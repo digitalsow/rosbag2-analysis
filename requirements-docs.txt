@@ -1,0 +1,5 @@
+# Shared pins for the normal project environment and docs-only installations.
+mkdocs==1.6.1
+# The readthedocs theme ships with MkDocs; no separate theme package.
+
+mkdocs-static-i18n==1.3.0

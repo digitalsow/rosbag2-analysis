@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
+  <title id="title">Pipeline: Arbeitsschritte und Gesamtstatus</title>
+  <desc id="description">Nach Konfigurationsprüfung und Metadaten folgen aktivierte Akquisitionen, Berechnungen, Jobs und Plots entsprechend ihren Abhängigkeiten. Das Ergebnis enthält Schrittstatus, Qualität und Artefaktverweise. Die Gesamtstatus succeeded, failed, invalid_configuration, partial und cancelled haben die Exitcodes 0, 1, 2, 3 und 130.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#2563eb"/></marker>
+    <marker id="arrow-gray" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#64748b"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172b4d; }
+      .heading { font-size: 26px; font-weight: 650; }
+      .body { font-size: 21px; }
+      .small { font-size: 18px; fill: #475569; }
+      .code { font-family: Consolas, "Liberation Mono", monospace; font-size: 22px; font-weight: 600; }
+      .label { font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1600" height="460" rx="16" fill="#ffffff"/>
+  <text x="28" y="36" class="heading">Pipeline: Arbeitsschritte und Gesamtstatus</text>
+  <text x="1572" y="32" class="label" text-anchor="end" fill="#64748b" style="fill:#64748b">PIPELINE-ERGEBNISSE</text>
+  <text x="28" y="444" class="small">Abhängige Schritte warten auf ihre Daten; unabhängige Arbeit läuft weiter. Fehlende Kennwerte sind null, keine Ersatznullen.</text>
+  <rect x="24" y="86" width="288" height="168" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="123" class="heading">Vorprüfung</text>
+  <text x="48" y="165" class="body">Config + Preconditions</text>
+  <text x="48" y="196" class="body">Optional: UI-Bestätigung</text>
+  <path d="M312 170H336" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="340" y="86" width="288" height="168" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="364" y="123" class="heading">Metadaten</text>
+  <text x="364" y="165" class="body">HTTP-Refresh</text>
+  <text x="364" y="196" class="body">Bag-Inventar prüfen</text>
+  <path d="M628 170H652" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="656" y="86" width="288" height="168" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="680" y="123" class="heading">Akquisition</text>
+  <text x="680" y="165" class="body">Aktivierte Datenabrufe</text>
+  <text x="680" y="196" class="body">Status je Schritt</text>
+  <path d="M944 170H968" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="972" y="86" width="288" height="168" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="996" y="123" class="heading">Verarbeitung</text>
+  <text x="996" y="165" class="body">Berechnung · Jobs · Plots</text>
+  <text x="996" y="196" class="body">Nach Abhängigkeiten</text>
+  <path d="M1260 170H1284" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="1288" y="86" width="288" height="168" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1312" y="123" class="heading">Ergebnis</text>
+  <text x="1312" y="165" class="body">Schritte + Qualität</text>
+  <text x="1312" y="196" class="body">Skalare + Artefakte</text>
+  <rect x="24" y="280" width="288" height="132" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="44" y="315" class="code" style="font-size:19px">succeeded</text>
+  <text x="44" y="348" class="body">Exit 0</text>
+  <text x="44" y="377" class="small">Alle angeforderten</text>
+  <text x="44" y="400" class="small">Schritte erfüllt</text>
+  <rect x="340" y="280" width="288" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="360" y="315" class="code" style="font-size:19px">failed</text>
+  <text x="360" y="348" class="body">Exit 1</text>
+  <text x="360" y="377" class="small">Erforderlicher Schritt</text>
+  <text x="360" y="400" class="small">nicht erfüllt</text>
+  <rect x="656" y="280" width="288" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="676" y="315" class="code" style="font-size:19px">invalid_configuration</text>
+  <text x="676" y="348" class="body">Exit 2</text>
+  <text x="676" y="377" class="small">Config / Preconditions</text>
+  <text x="676" y="400" class="small">ungültig</text>
+  <rect x="972" y="280" width="288" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="992" y="315" class="code" style="font-size:19px">partial</text>
+  <text x="992" y="348" class="body">Exit 3</text>
+  <text x="992" y="377" class="small">Teilresultat / Kennwerte</text>
+  <text x="992" y="400" class="small">unbekannt</text>
+  <rect x="1288" y="280" width="288" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1308" y="315" class="code" style="font-size:19px">cancelled</text>
+  <text x="1308" y="348" class="body">Exit 130</text>
+  <text x="1308" y="377" class="small">Vom Nutzer</text>
+  <text x="1308" y="400" class="small">unterbrochen</text>
+</svg>

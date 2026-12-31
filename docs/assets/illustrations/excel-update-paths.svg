@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
+  <title id="title">Zwei Excel-Jobs, unterschiedliche Zuordnung</title>
+  <desc id="description">Message Counts verwenden alle Bags des Metadatencaches und aktualisieren oder ergänzen Zeilen in Message_Counts. Berechnete GNSS-Kennwerte benötigen eine vorhandene eindeutige Zeile in Berechnungen. Beide Writer veröffentlichen über eine temporäre Datei und anschließenden Austausch.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#2563eb"/></marker>
+    <marker id="arrow-gray" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#64748b"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172b4d; }
+      .heading { font-size: 26px; font-weight: 650; }
+      .body { font-size: 21px; }
+      .small { font-size: 18px; fill: #475569; }
+      .code { font-family: Consolas, "Liberation Mono", monospace; font-size: 22px; font-weight: 600; }
+      .label { font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1600" height="460" rx="16" fill="#ffffff"/>
+  <text x="28" y="36" class="heading">Zwei Excel-Jobs, unterschiedliche Zuordnung</text>
+  <text x="1572" y="32" class="label" text-anchor="end" fill="#64748b" style="fill:#64748b">EXCEL-AUSGABEN</text>
+  <text x="28" y="444" class="small">Erforderlich ist eine Arbeitsmappe mit passenden Blättern und Headern. Fehlende Werte bleiben unbekannt.</text>
+  <rect x="24" y="84" width="400" height="132" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="48" y="121" class="heading">Metadatencache</text>
+  <text x="48" y="163" class="body">Alle Bags · Nachrichtenzähler</text>
+  <path d="M424 151H510" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="514" y="84" width="492" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="538" y="121" class="heading">Vollständiger Bag-Pfad</text>
+  <text x="538" y="163" class="body">Zeile zuordnen oder neu anlegen</text>
+  <path d="M1006 151H1092" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="1096" y="84" width="480" height="132" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1120" y="121" class="code">Message_Counts</text>
+  <text x="1120" y="163" class="body">Vorhandene Topic-Spalten füllen</text>
+  <rect x="24" y="240" width="400" height="132" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="48" y="277" class="heading">GNSS-Berechnung</text>
+  <text x="48" y="319" class="body">Ausgewähltes Bag · Kennwerte</text>
+  <path d="M424 307H510" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="514" y="240" width="492" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="538" y="277" class="heading">Genau eine passende Zeile</text>
+  <text x="538" y="319" class="body">Vorhandene Bag-Zeile erforderlich</text>
+  <path d="M1006 307H1092" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="1096" y="240" width="480" height="132" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1120" y="277" class="code">Berechnungen</text>
+  <text x="1120" y="319" class="body">Neue Kennwertspalten möglich</text>
+  <text x="48" y="406" class="small">Speichern: temporäre Datei neben dem Ziel</text>
+  <path d="M606 400H706" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="730" y="406" class="small">Vollständig schreiben</text>
+  <path d="M1015 400H1091" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="1115" y="406" class="small">Zielmappe austauschen</text>
+</svg>

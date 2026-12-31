@@ -1,0 +1,69 @@
+id: a_swarm_model
+label: A-SWARM model ship (1:10)
+# This is the recorded model ship, not the full-scale simulation vessel profile.
+identify_roles: [position, pose, imu, lidar_front, fore_rpm, aft_rpm, fore_azimuth, aft_azimuth]
+plot_adapter: model_ship
+map_datasource: unilidar
+roles:
+  position:
+    sources:
+      - {topic: /gnss, type: sensor_msgs/msg/NavSatFix, adapter: model_gps}
+      - {topic: /fmu/out/vehicle_gps_position, type: px4_msgs/msg/SensorGps, adapter: model_gps}
+      - {topic: /fmu/out/vehicle_global_position, type: px4_msgs/msg/VehicleGlobalPosition, adapter: model_gps}
+      # Use a single recorded receiver in priority order, never mix tracks.
+      - {topic: /a_swarm/vl_1/fix, type: sensor_msgs/msg/NavSatFix, adapter: model_gps}
+      - {topic: /a_swarm/vl_2/fix, type: sensor_msgs/msg/NavSatFix, adapter: model_gps}
+      - {topic: /a_swarm/vl_3/fix, type: sensor_msgs/msg/NavSatFix, adapter: model_gps}
+      - {topic: /a_swarm/vl_4/fix, type: sensor_msgs/msg/NavSatFix, adapter: model_gps}
+  pose:
+    sources:
+      - {topic: /fmu/out/vehicle_odometry, type: px4_msgs/msg/VehicleOdometry, adapter: model_pose}
+      - {topic: /fmu/out/vehicle_attitude, type: px4_msgs/msg/VehicleAttitude, adapter: model_pose}
+  # Prefer Pixhawk when both recorded streams exist; imu_source remains an explicit
+  # standalone override. imu_raw exposes the same stream, as in the existing add-on.
+  imu: &imu
+    sources:
+      - {topic: /fmu/out/sensor_combined, type: px4_msgs/msg/SensorCombined, adapter: pixhawk_imu}
+      - {topic: /unilidar/imu, type: sensor_msgs/msg/Imu}
+  imu_raw: *imu
+  lidar_front: {sources: [{topic: /unilidar/cloud, type: sensor_msgs/msg/PointCloud2}]}
+  # Optional processed recordings share these standard KISS/localization outputs.
+  kiss_odometry: {sources: [{topic: /kiss/odometry, type: nav_msgs/msg/Odometry}]}
+  kiss_map: {sources: [{topic: /kiss/local_map, type: sensor_msgs/msg/PointCloud2}]}
+  local_odometry: {sources: [{topic: /odometry/local, type: nav_msgs/msg/Odometry}]}
+  global_odometry: {sources: [{topic: /odometry/global, type: nav_msgs/msg/Odometry}]}
+  gps_odometry: {sources: [{topic: /odometry/gps_heck, type: nav_msgs/msg/Odometry}]}
+  filtered_position: {sources: [{topic: /gps/filtered_heck, type: sensor_msgs/msg/NavSatFix}]}
+  motor_command: {group: motors, canonical: /model/command, sources: [{topic: /fmu/in/vehicle_command, type: px4_msgs/msg/VehicleCommand}]}
+  steering_bb: {group: motors, canonical: /model/steering_feedback_bb, sources: [{topic: /servo_feedback/bb, type: '*'}]}
+  steering_sb: {group: motors, canonical: /model/steering_feedback_sb, sources: [{topic: /servo_feedback/sb, type: '*'}]}
+  fore_rpm:
+    group: motors
+    canonical: /model/pods/fore_rpm
+    sources:
+      - {topic: /a_swarm/pods/fore/propeller_rpm, type: std_msgs/msg/Float64}
+      - {topic: /a_swarm/pods/fore/propeller_rpm, type: std_msgs/msg/Float32}
+      - {topic: /a_swarm/pods/fore/propeller_rpm, type: std_msgs/msg/Int32}
+      - {topic: /a_swarm/pods/fore/propeller_rpm, type: std_msgs/msg/Int16}
+  aft_rpm:
+    group: motors
+    canonical: /model/pods/aft_rpm
+    sources:
+      - {topic: /a_swarm/pods/aft/propeller_rpm, type: std_msgs/msg/Float64}
+      - {topic: /a_swarm/pods/aft/propeller_rpm, type: std_msgs/msg/Float32}
+      - {topic: /a_swarm/pods/aft/propeller_rpm, type: std_msgs/msg/Int32}
+      - {topic: /a_swarm/pods/aft/propeller_rpm, type: std_msgs/msg/Int16}
+  fore_azimuth:
+    group: motors
+    canonical: /model/pods/fore_azimuth
+    sources:
+      - {topic: /a_swarm/pods/fore/azimuth_rad, type: std_msgs/msg/Float64}
+      - {topic: /a_swarm/pods/fore/azimuth_rad, type: std_msgs/msg/Float32}
+  aft_azimuth:
+    group: motors
+    canonical: /model/pods/aft_azimuth
+    sources:
+      - {topic: /a_swarm/pods/aft/azimuth_rad, type: std_msgs/msg/Float64}
+      - {topic: /a_swarm/pods/aft/azimuth_rad, type: std_msgs/msg/Float32}
+# No full-scale camera calibration or assumed mounting offsets apply to this rig.
+calibrations: []

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
+  <title id="title">Wo die Ergebnisse eines Laufs ankommen</title>
+  <desc id="description">Eine Analyse liefert eine strukturierte Zusammenfassung, abhängig von den gewählten Jobs lokale Dateien und abhängig von den Plots interaktive Fenster. JSON wird nur bei expliziter Umleitung gespeichert. Viewer sind kein automatischer Datei-Export; die Anwendung hat keinen allgemeinen Ausgabeordner pro Lauf.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#2563eb"/></marker>
+    <marker id="arrow-gray" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#64748b"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172b4d; }
+      .heading { font-size: 26px; font-weight: 650; }
+      .body { font-size: 21px; }
+      .small { font-size: 18px; fill: #475569; }
+      .code { font-family: Consolas, "Liberation Mono", monospace; font-size: 22px; font-weight: 600; }
+      .label { font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1600" height="460" rx="16" fill="#ffffff"/>
+  <text x="28" y="36" class="heading">Wo die Ergebnisse eines Laufs ankommen</text>
+  <text x="1572" y="32" class="label" text-anchor="end" fill="#64748b" style="fill:#64748b">ERGEBNISSE &amp; DATEIEN</text>
+  <text x="28" y="444" class="small">Die Ziele werden einzeln konfiguriert. Ein allgemeiner Laufordner und ein automatisch gespeichertes Run-Manifest fehlen noch.</text>
+  <rect x="24" y="160" width="290" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="48" y="197" class="heading">Analyse</text>
+  <text x="48" y="239" class="body">Gewählte Operationen</text>
+  <text x="48" y="270" class="body">Status · Qualität</text>
+  <path d="M314 240H354M354 127V359" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M354 127H422" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M354 243H422" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M354 359H422" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="426" y="78" width="1150" height="98" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="450" y="116" class="heading">Zusammenfassung</text>
+  <text x="450" y="151" class="body">--json → stdout; nur explizite Umleitung erzeugt z. B. var/result.json</text>
+  <rect x="426" y="194" width="1150" height="98" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="450" y="232" class="heading">Lokale Dateien</text>
+  <text x="450" y="267" class="body">Cache: vier JSONs  ·  Excel: Arbeitsmappe  ·  Downloads: Kamera-ZIP / LAZ-Pakete</text>
+  <rect x="426" y="310" width="1150" height="98" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="450" y="348" class="heading">Interaktive Darstellung</text>
+  <text x="450" y="383" class="body">Karte · Zeitreihen · Kamera · LiDAR  →  kein allgemeiner automatischer Datei-Export</text>
+</svg>

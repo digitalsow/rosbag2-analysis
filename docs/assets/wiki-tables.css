@@ -1,0 +1,20 @@
+/* Use desktop space while retaining the theme's mobile navigation breakpoint. */
+.wy-nav-content { max-width: 1440px; }
+.rst-content { min-width: 0; overflow-wrap: break-word; }
+.rst-content img, .rst-content svg { max-width: 100%; height: auto; }
+.rst-content pre { max-width: 100%; overflow-x: auto; }
+
+/* Wrap prose; keep long identifiers breakable inside scrollable tables. */
+.rst-content .wy-table-responsive table { width: 100%; }
+.rst-content .wy-table-responsive table th,
+.rst-content .wy-table-responsive table td { white-space: normal; vertical-align: top; }
+.rst-content .wy-table-responsive table td code { white-space: normal; overflow-wrap: anywhere; }
+
+/* Scroll dense tables as a unit on phones rather than squeezing each column. */
+@media (max-width: 767px) {
+  .rst-content .wy-table-responsive table { display: table; min-width: 36rem; }
+}
+
+.wiki-languages { margin: .4rem 0 .8rem; }
+/* Leave the last navigation entry reachable above the fixed repository footer. */
+.wy-menu-vertical { padding-bottom: 7rem; }

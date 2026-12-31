@@ -1,0 +1,104 @@
+plots:
+  _preconditions:
+  ### Plot Zeitreihen:
+  ### GNSS / IMU Plots
+    plot_gps_pose_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_gps_pose_over_time_bug_vs_heck:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_nav_sat_fix_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_twist_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_imu_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_imu_raw_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_imu_and_imu_raw_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_magnetic_field_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_barometric_pressure_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_filter_status_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_temperature_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+  ### Berechnete GNSS / IMU Plots
+    plot_gnss_velocity_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_gnss_acceleration_over_time:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+  ### Motor Plots
+    plot_motor_over_time_propulsion_and_steering:
+      all:
+        - type: aquisition
+          key: fetch_motors_data
+    plot_motor_over_time_powerconsumption:
+      all:
+        - type: aquisition
+          key: fetch_motors_data
+  ### Anemometer Plots
+    plot_anemometer_data_over_time:
+      all:
+        - type: aquisition
+          key: fetch_anemometer_data
+  ###  mixed Plots
+    plot_pose_w_over_anemometer_compass:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+        - type: aquisition
+          key: fetch_anemometer_data
+  ### 
+    plot_route_map:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+    plot_route_map_all_odom:
+      all:
+        - type: aquisition
+          key: fetch_gps_data
+        - type: aquisition
+          key: post_process_odom_data
+    show_lidar_viewer:
+      all:
+        - type: aquisition
+          key: fetch_lidar_timestamps
+    show_camera_viewer:
+      all:
+        - type: aquisition
+          key: fetch_camera_timestamps
+
+jobs:
+  _preconditions:
+    write_calculation_results_excel:
+      all:
+        - type: aquisition
+          key: fetch_gps_data

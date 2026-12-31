@@ -1,0 +1,127 @@
+site_name: Postprocessing Wiki
+site_description: Rosbag-Analyse, reproduzierbare Forschung und DB3-/MCAP-Clientverträge
+repo_name: rosbag2-analysis
+repo_url: https://github.com/digitalsow/rosbag2-analysis
+edit_uri: ''
+docs_dir: docs
+site_dir: var/docs-site
+use_directory_urls: true
+exclude_docs: '/reports/
+
+  /development/publication.de.md
+
+  /development/publication.md
+
+  '
+theme:
+  name: readthedocs
+  locale: de
+  highlightjs: false
+extra_css:
+- assets/wiki-tables.css
+plugins:
+- i18n:
+    docs_structure: suffix
+    fallback_to_default: true
+    languages:
+    - locale: de
+      default: true
+      name: Deutsch
+      build: true
+      theme:
+        locale: de
+      site_name: Postprocessing – Entwicklerwiki
+    - locale: en
+      name: English
+      build: true
+      theme:
+        locale: en
+      nav_translations:
+        Nutzung: Usage
+        Betrieb: Operations
+        Architektur: Architecture
+        Entwicklung: Development
+        Referenz: Reference
+        Reproduzierbarkeit: Reproducibility
+        Start: Home
+        Schnellstart: Quickstart
+        Konfiguration: Configuration reference
+        GPS und Routenkarte: GPS data and route maps
+        Excel-Ausgaben: Excel outputs
+        Kamerabilder: Camera viewer, stream and image export
+        LiDAR und LAZ: Display and export LiDAR
+        LiDAR auf Kamerabilder: Project LiDAR onto camera images
+        Quellrate für Kamera und LiDAR: How many camera and LiDAR frames are loaded?
+        Ergebnisse und Dateien: Results, files and repeat runs
+        Fehlersuche: Troubleshooting
+        Glossar: Glossary
+        Analyse ohne Desktopfenster: Analysis without desktop windows
+        Repository-Karte: Developer introduction and repository map
+        Versionierung und Kompatibilität: Versioning and compatibility
+        Repository-Validierung und Tests: Repository validation
+        Wikis bauen und pflegen: Build and maintain the wikis
+        Pipeline und Exitcodes: 'Pipeline: results, preflight and exit codes'
+        HTTP-Client: 'HTTP client: configuration, errors and lifecycle'
+        Laufkennungen und Diagnosemetriken: Run identifiers and diagnostic metrics
+        API-Kompatibilität: Compatibility with the data API
+        DB3-/MCAP-Formate: DB3/MCAP API formats
+        Python-API: Python analysis entry points
+        Reproduktionsprotokoll: Reproducing an analysis with post_processing_raw_data
+        Instanz konfigurieren: Configure an instance
+        Container-Shell: Container shell
+        API-Referenz bauen: Build the API reference
+        Wiki starten: Start the wiki
+        Dokumentation exportieren: Export documentation
+        Repository prüfen: Validate the repository
+        Export prüfen: Validate the export
+        Dokumentationsserver: Documentation server
+        Extraktion messen: Benchmark extraction
+      site_name: Postprocessing – Developer wiki
+- search:
+    lang:
+    - de
+    - en
+hooks:
+- tools/docs_hooks.py
+markdown_extensions:
+- admonition
+- attr_list
+- def_list
+- tables
+- toc:
+    permalink: true
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+nav:
+- Start: README.md
+- Nutzung:
+  - Schnellstart: usage/quickstart.md
+  - Konfiguration: usage/configuration.md
+  - GPS und Routenkarte: usage/gps-route.md
+  - Excel-Ausgaben: usage/excel.md
+  - Kamerabilder: usage/camera.md
+  - LiDAR und LAZ: usage/lidar.md
+  - LiDAR auf Kamerabilder: usage/camera-lidar-overlay.md
+  - Quellrate für Kamera und LiDAR: usage/source-rate.md
+  - Ergebnisse und Dateien: usage/outputs.md
+  - Fehlersuche: usage/troubleshooting.md
+  - Glossar: usage/glossary.md
+- Entwicklung:
+  - Repository-Karte: development/getting-started.md
+  - Versionierung und Kompatibilität: development/versioning.md
+  - Repository-Validierung und Tests: operations/repository-validation.md
+  - Wikis bauen und pflegen: operations/documentation-site.md
+- Referenz:
+  - Pipeline und Exitcodes: operations/pipeline.md
+  - HTTP-Client: operations/http-client.md
+  - Laufkennungen und Diagnosemetriken: operations/diagnostics.md
+  - API-Kompatibilität: operations/api-compatibility.md
+  - DB3-/MCAP-Formate: operations/api-formats.md
+  - Python-API: reference/python-api.md
+- Reproduzierbarkeit:
+  - Reproduktionsprotokoll: research/reproducibility.md

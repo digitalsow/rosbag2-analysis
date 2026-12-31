@@ -1,0 +1,25 @@
+backend:
+  base_url: http://127.0.0.1:5000
+paths:
+  cache_dir: ./var/cache
+  preconditions_dir: ./config/preconditions
+  rosbag_dir: /data/bagfiles/example
+  excel_path: ./var/results.xlsx
+time_window:
+  bagfolder_name: example
+  start_utc: '2026-01-01T00:00:00Z'
+  stop_utc: '2026-01-01T00:01:00Z'
+gnss: {mode: auto, sample_every: 1}
+recording_profile: auto
+aquisition: {fetch_gps_data: false, fetch_camera_timestamps: false, fetch_lidar_timestamps: false}
+jobs: {}
+plots: {}
+camera:
+  topics: []
+  mode: first_frame
+  max_fps: 10
+  lidar_overlay: false
+  overlay_matches_only: false
+  detection: {enabled: false, model: none, confidence: 0.25}
+lidar: {point_topics: [], target_frame: null, urdf_file: null}
+map: {datasource: triple_lidar}

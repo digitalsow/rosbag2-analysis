@@ -1,0 +1,17 @@
+# Desktop profile: CPython 3.10-3.12; direct dependencies pinned.
+# Shares the headless scientific versions; use one OpenCV provider per venv.
+PyYAML==6.0.3
+numpy==1.26.4
+matplotlib==3.9.4
+requests==2.34.2
+pandas==2.2.2
+openpyxl==3.1.5
+plotly==7.1.0
+pyproj==3.7.1
+opencv-python==4.10.0.84
+open3d==0.19.0
+scipy==1.13.1
+pyarrow==16.1.0
+
+# Wiki builds use the same activated project environment.
+-r requirements-docs.txt

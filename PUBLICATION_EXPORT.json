@@ -1,0 +1,3545 @@
+{
+  "schema": "rosbag-publication-export.v1",
+  "project": "rosbag2-analysis",
+  "created_at_utc": "2026-12-31T14:21:16.136216+00:00",
+  "source": {
+    "commit": "6bc5d686881959bdd2d0d80bf5a28087898a83b8",
+    "dirty": false
+  },
+  "profile_sha256": "c3adebe0658e61469a0e3ed4583f9403956233b2980f38451658021a08ca7218",
+  "scope": {
+    "included": [
+      "runtime code",
+      "selected offline tests",
+      "public developer guides",
+      "original licenses",
+      "study scripts and synthetic regression tests for the submitted manuscript"
+    ],
+    "excluded": [
+      "Git history",
+      "internal wiki",
+      "training",
+      "detector implementations, weights and project model registries",
+      "private recordings/results",
+      "research imagery",
+      "meshes/shapefiles/theses",
+      "experiment calibration files and calibration procedure",
+      "A-SWARM local_model_ship add-on; reintegration deferred"
+    ],
+    "detector": "optional interface for locally installed detectors and user-supplied weights, disabled by default",
+    "calibration": "user-supplied approved files required"
+  },
+  "native_runtime_validation": "not_run",
+  "publication_status": "review_candidate",
+  "inputs": [
+    {
+      "path": "CITATION.md",
+      "sha256": "4d99f684c7e90554bb2c452a961b44a5f44b8d3850ece8d5864f982978dc7032"
+    },
+    {
+      "path": "compatibility.json",
+      "sha256": "160023b4ac26bde3221af21906264a0a452aef7057c3b34464e88dd35f54a44f"
+    },
+    {
+      "path": "config/preconditions/preconditions.yaml",
+      "sha256": "55a2797489e6bd293acbe0a9c9eec542508733f6cc2dc7a45f43a11bf1e4c0e3"
+    },
+    {
+      "path": "config/profiles/a_swarm_model.yaml",
+      "sha256": "0081f8152a649c777420ce76974b315c22921683e146b7fc3d505b0c0d0fe3b3"
+    },
+    {
+      "path": "config/profiles/base.yaml",
+      "sha256": "5c78323d7899bc614747757bec1e2df4dd2332fcba7dd5f4c78432dbb4c5f443"
+    },
+    {
+      "path": "config/profiles/boris_kluge.yaml",
+      "sha256": "5c1d512160545b0daf6f1ef3a893e9e9bd1725babc1e65a1488e5993fafbe379"
+    },
+    {
+      "path": "docs/assets/illustrations/camera-playback-flow.svg",
+      "sha256": "05b20ff8449ac0cad08f844b52cff9acb2a3d3325debd097f0bdf01bfa8afedc"
+    },
+    {
+      "path": "docs/assets/illustrations/configuration-contexts.svg",
+      "sha256": "ca034706bac8e270faec1a12bab78829ee9735bc64c3a5906ab15d69fb34bf5c"
+    },
+    {
+      "path": "docs/assets/illustrations/exact-message-references.svg",
+      "sha256": "f50acbb6b3b907784c6ff79297008268268326ae06e1fb1ada79695ec56a8d96"
+    },
+    {
+      "path": "docs/assets/illustrations/excel-update-paths.svg",
+      "sha256": "09a6b0fc1e1fe0e04af26beeedc5bf0d3bfc5eb99372b7b58a16986a825acd9c"
+    },
+    {
+      "path": "docs/assets/illustrations/gnss-route-flow.svg",
+      "sha256": "f130acf77f0bf4e799f6d088dd061db77cbabb2e77c9350f6b45eee08ff93619"
+    },
+    {
+      "path": "docs/assets/illustrations/http-client-lifecycle.svg",
+      "sha256": "a9785acf3e1e346a5baf2c8022d41c4af37703b4635bf5981a2077bb7787642b"
+    },
+    {
+      "path": "docs/assets/illustrations/lidar-geometry-flow.svg",
+      "sha256": "1eb46d1333d8145630162cd968c400574f5ee98a2c6dc874b1efefb737a6aca7"
+    },
+    {
+      "path": "docs/assets/illustrations/output-destinations.svg",
+      "sha256": "50e65f8096fb833ebfb786f11bb8e3d26cc020d2217cddebe3d5a98c7ee0d525"
+    },
+    {
+      "path": "docs/assets/illustrations/pipeline-results.svg",
+      "sha256": "04141570cac0247058ab3fa91411151760c5cbfa806716a45eab9287ca60dfdc"
+    },
+    {
+      "path": "docs/assets/illustrations/quickstart-flow.svg",
+      "sha256": "267cd9226766a057747178bf0ae480bb3c41e2f1d66be271ad39803bc2c64ba6"
+    },
+    {
+      "path": "docs/assets/wiki-tables.css",
+      "sha256": "05db698c1850f5879ec2c2835f402b26a308115abb820836c5eb68c0a0982cd4"
+    },
+    {
+      "path": "docs/development/getting-started.en.md",
+      "sha256": "b18f80f5157c016c7e2228ff856df9eead3e98758d45492c0db92a911c2b79b1"
+    },
+    {
+      "path": "docs/development/getting-started.md",
+      "sha256": "89f5fb02ac077b54d1ff307217b9b1a30f3dee8de92e74a2d6355d34ccabdc06"
+    },
+    {
+      "path": "docs/development/versioning.en.md",
+      "sha256": "c79a38e141c7066b55d0f6a46451a76a60622e357c3ec2d686cd136b9283abff"
+    },
+    {
+      "path": "docs/development/versioning.md",
+      "sha256": "3d1ef4f46e456e811861960a896343deb38f3f21803d27efe4d8063e1fa4f8d7"
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "sha256": "cdf8658f7743ea2d3c14ceb8d79a8a221361288fd9dcac0a414aa08a27721fb2"
+    },
+    {
+      "path": "docs/operations/api-compatibility.md",
+      "sha256": "9887126d07c00288b7c58a2204768281131483750760d6404bdef1bdd4e813cd"
+    },
+    {
+      "path": "docs/operations/api-formats.en.md",
+      "sha256": "48b35925b475915e7d890f6cdfaf8aa5f0f8f47785ce3d1dda5a71905bfbf61f"
+    },
+    {
+      "path": "docs/operations/api-formats.md",
+      "sha256": "c8cc03bf6dfbc62f2a71cb5dcff4c82f3a737fe10f4b716812b0c4c072d8c00c"
+    },
+    {
+      "path": "docs/operations/diagnostics.en.md",
+      "sha256": "edbadca93e4de5bcd384fc77094cead8a1093cb32672e2a1db402939d82b943d"
+    },
+    {
+      "path": "docs/operations/diagnostics.md",
+      "sha256": "db1cfbf2c8f6288acabbeff1fe39a53ceca36a248441c7eee3cea33e72628101"
+    },
+    {
+      "path": "docs/operations/documentation-site.en.md",
+      "sha256": "b0bcca6477eb6d1abd58d7d9031d3fb4a0bf71f41a15126cda81802efefcf7a7"
+    },
+    {
+      "path": "docs/operations/documentation-site.md",
+      "sha256": "208640c1b04c7e1d8d23cd7972f20c456cbdfd344e420dbca076620ba05fffe4"
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "sha256": "79b6e5369f11395f278ea62f6908aab78106b032c486f5d269935b345c256002"
+    },
+    {
+      "path": "docs/operations/http-client.md",
+      "sha256": "cf7ae5560ef8412b90eeeeca709b9d512598cd735309b3030da1b819d8e04c85"
+    },
+    {
+      "path": "docs/operations/pipeline.en.md",
+      "sha256": "788bdc9caf0cca92afdbeef0914bc4c31a760748cd9970e4b46c021874ba9772"
+    },
+    {
+      "path": "docs/operations/pipeline.md",
+      "sha256": "b881f5d67fd76abf33fe8f37eeb12731909b875e3fa591538af3d8c4394c0ba6"
+    },
+    {
+      "path": "docs/operations/repository-validation.en.md",
+      "sha256": "488bd36a3d0467286753162b0c3551169c9ef56197a1a7acb159a51a32a2a1f7"
+    },
+    {
+      "path": "docs/operations/repository-validation.md",
+      "sha256": "f98320d7a4f5cb8b0e773cffbb87c2d78e3f68cb581010e6a054d58758f69a90"
+    },
+    {
+      "path": "docs/README.en.md",
+      "sha256": "1107cd0c2dd8da195f83d2f0e40769fc9952c9cb579e20fea56746950c9ffbc9"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "783521e312d06e4ac929ce7b575421d0b473bf0b6d1dfd39aaff44594e762a98"
+    },
+    {
+      "path": "docs/reference/python-api.en.md",
+      "sha256": "883949db71de352cc3c82b9a77783856dba4872a436550baa11ded2e66bb99b3"
+    },
+    {
+      "path": "docs/reference/python-api.md",
+      "sha256": "e37f42d794824086ee3cc4c0993709d8f43569ad9e0ab0ccfde069a693755705"
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "sha256": "0c89614b1c7369e25bfe1e545b9c38d3ee4910ca33aa905633d7d902031ba372"
+    },
+    {
+      "path": "docs/research/reproducibility.md",
+      "sha256": "dd27560e20b76296b0fba91ea51970ef5e14bb592dbde01039261d612e493e97"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.en.md",
+      "sha256": "2e578ae223780587bbeab838375193fb056f156dd4fd39cbef73c4cf296bd7e5"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.md",
+      "sha256": "ff3f8c48483185a800ac8069b84841ad5a8364ae8508bef75778c4bb4bdd679d"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "sha256": "214b8cd387f7dd84489b95f63cd1cf3f815ef3df6dbacabf661fb2e33b709271"
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "sha256": "bc98eeae9c04d416c78b244db54d650fe99b26f46cdffd592897391eee595a68"
+    },
+    {
+      "path": "docs/usage/configuration.en.md",
+      "sha256": "1f950d77d60d2d7a8a0f78ca884174b8e3c6ced7ede6c74f9840c2784c228e85"
+    },
+    {
+      "path": "docs/usage/configuration.md",
+      "sha256": "68d9eb0818dd24afa2aeba390c8022d81d565f1085d110dd4b9aed9eeff74278"
+    },
+    {
+      "path": "docs/usage/excel.en.md",
+      "sha256": "0be58c0a6a2742b83b624691eb4fb19754b5ee2664aae444a876929cfbb1a4d3"
+    },
+    {
+      "path": "docs/usage/excel.md",
+      "sha256": "103198c479c3a2531e3ecded36d48e76ae9cfaba0ccdd77112dc9166f38cd6b8"
+    },
+    {
+      "path": "docs/usage/glossary.en.md",
+      "sha256": "98c7def7e2f65ef7bc175ca2a4f2b3e7b1791c65a3833d846d2731ed5a3f5c57"
+    },
+    {
+      "path": "docs/usage/glossary.md",
+      "sha256": "50f60d80b289d4aeee02dbb9c345688c2c011183141d029a02fe70657a001a67"
+    },
+    {
+      "path": "docs/usage/gps-route.en.md",
+      "sha256": "4eb85f40c12ab9ad4b278560b988e0c310d5eeee4ae1e958ffc6eb746b8c8118"
+    },
+    {
+      "path": "docs/usage/gps-route.md",
+      "sha256": "5657611f6f8663fd6e4c25fca2d2f4ad12cc175abb3972332ddad2ff09a8de07"
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "sha256": "2beecd338128a6cb7cb2abf53871bc97a6c29c439073416ee7e3a495313ce36a"
+    },
+    {
+      "path": "docs/usage/lidar.md",
+      "sha256": "653325869ef34d0cb3b0455f2792a97fcd5bfc467c406cdb1e3d7c509567f41b"
+    },
+    {
+      "path": "docs/usage/outputs.en.md",
+      "sha256": "1e3af653ade039043379c009dd9d946f33239ec64d5775ed73cde0cf62cec7af"
+    },
+    {
+      "path": "docs/usage/outputs.md",
+      "sha256": "b5c5bf0421d3bf69ef1f40194b91583f3881af922e9c85cd77df9883f79b70e2"
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "sha256": "c3c1d167fd413711570bb90c4c40a579f1ca7b607b9a11de16c3b17acc8eaacf"
+    },
+    {
+      "path": "docs/usage/quickstart.md",
+      "sha256": "1cd04caeceb14f79d622745356e754031b012c76b84cfc37f48c30b11b1b8b64"
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "sha256": "83d98c7b511285533ce1dabef01b71cef2c990f99bbb3b286600ddf86cb68513"
+    },
+    {
+      "path": "docs/usage/source-rate.md",
+      "sha256": "ad4bd13595956fe1a6b081e0a44cf59c2a3c99e3e8e0891de4d4527333b96c82"
+    },
+    {
+      "path": "docs/usage/troubleshooting.en.md",
+      "sha256": "20be0001afdc66038278dfbc65ecf058166ae665743465033ad2b8cdc403c09a"
+    },
+    {
+      "path": "docs/usage/troubleshooting.md",
+      "sha256": "5f490f18e9a735c5dc4b7349b45b21977d33ffa3d2cd34cd37c34dbf4eb7bc4f"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c96ce56dd17dcecf79af7b2b1b04de3dae2cb5535caf1dbe456265af6f200544"
+    },
+    {
+      "path": "mkdocs.yml",
+      "sha256": "ea131514cfcb174cb1043c726fb32b5cef2631423fec1d9ea94eefbc480dc358"
+    },
+    {
+      "path": "publication/export-profile.json",
+      "sha256": "c3adebe0658e61469a0e3ed4583f9403956233b2980f38451658021a08ca7218"
+    },
+    {
+      "path": "publication/overrides/build_docs.py",
+      "sha256": "674dae684c3b94921d55565eee0548cce4f7acb8fd5c434f8231e31d1efc2f02"
+    },
+    {
+      "path": "publication/overrides/camera_detection.py",
+      "sha256": "c12461caf4248269c6cfe7f7c7f4a24e33d36adceececc4c253379c2964248bd"
+    },
+    {
+      "path": "publication/overrides/config.yaml",
+      "sha256": "2528428f82c3149f2ed6947761b3c004d34d6689e70bf405771e2e896cd451a5"
+    },
+    {
+      "path": "publication/overrides/CONTRIBUTING.md",
+      "sha256": "cf9cac788b32651003e88295c854fa7bb8ab28cbe2eb985fca50e15a4ad0a58e"
+    },
+    {
+      "path": "publication/overrides/docs_hooks.py",
+      "sha256": "a7682f2b29b4898d7c96a8c001236ce0d9914130bf3200d6ead1ff09877fd3bf"
+    },
+    {
+      "path": "publication/overrides/gitignore.txt",
+      "sha256": "c8a032c1e442a28bea954382255f7b21b54f503634bb382d2e8b75c049a6508f"
+    },
+    {
+      "path": "publication/overrides/plot_route_map.yaml",
+      "sha256": "dfb3a6f4d5247a289d6a0c1da3f0fd9816051372756090f9c7e642fe28dbd14e"
+    },
+    {
+      "path": "publication/overrides/README.de.md",
+      "sha256": "5b6e83611a51ea6b537f4587674a7ce7c4b4c9240d2dc777a11fac00ed4d2b4a"
+    },
+    {
+      "path": "publication/overrides/README.md",
+      "sha256": "4c82d60c6c5963d7148160fbec397adb50e37c0483774d5082acaa5fd1e2e0c5"
+    },
+    {
+      "path": "publication/overrides/THIRD_PARTY.md",
+      "sha256": "44bd3e3cb103ff8bf01fafe658a71f0daeca3c70cd6dab3c702715cd735f1ada"
+    },
+    {
+      "path": "publication/overrides/validate_docs_site.py",
+      "sha256": "19f2c6ed684622d667f9effdc8edc64c9875239c86fd495b38a2c98c1d86260d"
+    },
+    {
+      "path": "publication/overrides/wiki.py",
+      "sha256": "fa23b022ae7b610c4e4004bf4e17bff5cf93f31513960777123043529affe5f0"
+    },
+    {
+      "path": "requirements-docs.txt",
+      "sha256": "efd8bd7580291d614cbcd153de41f5380e316980326279ea317421fed63e4dc2"
+    },
+    {
+      "path": "requirements-headless.txt",
+      "sha256": "cd3a03f64d6b56e24f47e67167b5e36884bd8c2cd8d03b0402ed5159ce2e7371"
+    },
+    {
+      "path": "requirements-test.txt",
+      "sha256": "8f5e19ec5139289929e85c9339791120d2d14e11712a2127c9b77ffd353d594b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0139e36af9a8d1f31f9a7afdcb7415eb1af4c9af7b0b8912e2d15dffc4a7a838"
+    },
+    {
+      "path": "scripts/assemble_survey.py",
+      "sha256": "4319fc8efbb767394406ce155763f1d8665ea1c6be075b9ebe45a6d39cb204a3"
+    },
+    {
+      "path": "scripts/benchmark_boris_access.py",
+      "sha256": "f082e2c8924a47c2cd1f1eb348323721c5e9d6992cc6cd4c7714676144684665"
+    },
+    {
+      "path": "scripts/boris_survey.py",
+      "sha256": "fc9b982d7572b6b49d2e981b853524a2933e0250d9b645748b413ff3e8f5799b"
+    },
+    {
+      "path": "scripts/bump_version.py",
+      "sha256": "101a99ab1f12552422cf8a02dd517f0d11db05c1a8ab952988300bd070f06b01"
+    },
+    {
+      "path": "scripts/check_boris_browser.py",
+      "sha256": "ccdafa507b4544930e9e32bf73094b69ec79a0027c402f39a79e2d2310d2f93c"
+    },
+    {
+      "path": "scripts/check_boris_integrity.py",
+      "sha256": "28452f8f66bb18686d8695a17a39338196649f7186f0fbc0a325218decb65542"
+    },
+    {
+      "path": "scripts/check_boris_pairing.py",
+      "sha256": "902c95261658f5f1fe111810eb6ce465f4f21cb17f76206d91cab286107c6504"
+    },
+    {
+      "path": "scripts/check_boris_retrieval.py",
+      "sha256": "e349ae62e79316f9df7690b633e59bf67ffb1e9633fa5a2b77602f4ad5b47b0a"
+    },
+    {
+      "path": "scripts/check_boris_selection.py",
+      "sha256": "56ae7610b7376ba0804f3e387f8482b396fa19bd8b54083a40772fa203c89531"
+    },
+    {
+      "path": "scripts/check_boris_storage.py",
+      "sha256": "db6295fef4b7aff794f3782689b6a0314483448b4cc7917c3e9bd151b5219d34"
+    },
+    {
+      "path": "scripts/compare_survey_gnss.py",
+      "sha256": "06b7f1692a5e988062e1f7c5884aa189f7b0e691505f5e4b0650427cff1d4aa5"
+    },
+    {
+      "path": "scripts/create_excel_template.py",
+      "sha256": "2b5fa4f95bc136d4dbda0880b8d48a7ed16f3e270ea337e89ffc09ab0d63e62f"
+    },
+    {
+      "path": "scripts/export_lidar_frames.py",
+      "sha256": "46633eefc3f531c46a4516b27445764e7bca42eb1d66ae30d705b481d0632a16"
+    },
+    {
+      "path": "scripts/fetch_boris_retrieval.py",
+      "sha256": "7db09981cb2e69f7d4d6b040437c09f55d29982caa52d7dda56f0e114c1903a4"
+    },
+    {
+      "path": "scripts/fetch_survey.py",
+      "sha256": "0e044f18e5adec247a7c11e4370eb66f2fa89dfcadfadc52782f37d1d96a4a72"
+    },
+    {
+      "path": "scripts/main.py",
+      "sha256": "8200418e9e8be84eb45cb39807c727e2579293e677e12c272af549406e3b6e0a"
+    },
+    {
+      "path": "scripts/main_local.py",
+      "sha256": "e43fa5135da1abb32a20b567ce2ca0d04ab0a35582474313cd7320369229e765"
+    },
+    {
+      "path": "scripts/paper/__init__.py",
+      "sha256": "aa8675ff7b388cd6727a4a8ea6c3a74daf8accad44ad839d5a6f93c1356275a3"
+    },
+    {
+      "path": "scripts/paper/camera_samples.py",
+      "sha256": "33f5f7e04f7d270c9a682555730199b2106fc7581f58286b0f4812cb32b3be68"
+    },
+    {
+      "path": "scripts/paper/inventory.py",
+      "sha256": "a35c6e7d66151afe5cbd8a823ffafbe0ece6924dca54db5e9c3f9e7deed44e68"
+    },
+    {
+      "path": "scripts/paper/overlay.py",
+      "sha256": "3e7df561fc977023eb3fe5e174ba3715446aff19d55c0e78dee929e199b1679c"
+    },
+    {
+      "path": "scripts/paper/plots.py",
+      "sha256": "d9e6653ccc9d95c4860b5dba447cd955714c207f5f168082ddfbc528265417da"
+    },
+    {
+      "path": "scripts/paper/repetitions.py",
+      "sha256": "98a6a52cd609d7c37eb1d48b07b2fe82cef60349dec0a59aa18734fe0fe51da8"
+    },
+    {
+      "path": "scripts/paper/storage.py",
+      "sha256": "c7d12261143f4627808748905f90ca49f4bab035a626505df49c2d2e3e99a12e"
+    },
+    {
+      "path": "scripts/paper/trial.py",
+      "sha256": "423fcd05d99035b7d4844087f42dea672449a10bdce76276876a20cee53f2e08"
+    },
+    {
+      "path": "scripts/summarize_boris_access.py",
+      "sha256": "b485e16681a670ef554267234b3d2bc6ccb144fc8dcb74fe62fae017f04eb40c"
+    },
+    {
+      "path": "scripts/survey_workbook.mjs",
+      "sha256": "7bd9fa652c6c0ad85ee80eec4ef7d27526f9f8936268d61b6b950224cf5f62ce"
+    },
+    {
+      "path": "scripts/verify_survey.py",
+      "sha256": "c8dfaf417ab676224557ed5bd5fef187b32648b7c21e194fda9d0349bc41d1f0"
+    },
+    {
+      "path": "scripts/web_worker.py",
+      "sha256": "2e99a6ebe3642977f6c950d5e0a9cc6427d217e88613394a19b5b6d884da380f"
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/core/api_artifacts.py",
+      "sha256": "20af5e7c80c3bae4e22680b619dc5d1b2807c3a4e9841070f12f83bca6bf1608"
+    },
+    {
+      "path": "src/core/api_formats.py",
+      "sha256": "88f4804959b86629f8a1f976cf517664e5e3a589e5d2bbec512d12f3b9dcb50e"
+    },
+    {
+      "path": "src/core/boris_retrieval.py",
+      "sha256": "88ead003d13ea5078026aaa47f1a759d703aa8b4ee3183d63bdc9c5be9774117"
+    },
+    {
+      "path": "src/core/calculations.py",
+      "sha256": "8cdfa8c7ac018efb6062f44fbecd0086852383911ef46d6d97c637bcb03b3acf"
+    },
+    {
+      "path": "src/core/calculations_local.py",
+      "sha256": "ccaba7b6d77cfaf980b2a2901cc19dd581e25c64dfbaddd445a70de63b824366"
+    },
+    {
+      "path": "src/core/camera_annotations.py",
+      "sha256": "88bd7fb7b15dd91e845c2b85a477434a87958d8538a51cf07f365f494e160311"
+    },
+    {
+      "path": "src/core/camera_companions.py",
+      "sha256": "8d7c831e1848cf2d43dd6aab9e4c34688835ecbc46d638bf9cdc11c59774e544"
+    },
+    {
+      "path": "src/core/camera_context.py",
+      "sha256": "4882a9687226e00c8adaaf9d576018ef73f254c20bc1b4faacac0c75f008a0d0"
+    },
+    {
+      "path": "src/core/camera_frames.py",
+      "sha256": "21e6b4f9358157608a78f19f9e6cd17f62281cd97f5027c5d9d3c84b835742e9"
+    },
+    {
+      "path": "src/core/camera_pages.py",
+      "sha256": "a21e0f30066234e508d796a316091cfd748610c09c7afce4927af6083aef425e"
+    },
+    {
+      "path": "src/core/camera_stream.py",
+      "sha256": "3bbdc32962a04c5a91048ba7d451bdd7c2c4f1be4faee1d05fc23c2e20eb94f4"
+    },
+    {
+      "path": "src/core/camera_windows.py",
+      "sha256": "e03c65106715186cdf018186dcd97110190e6c633603cd89dd0431a1934c1b20"
+    },
+    {
+      "path": "src/core/check_preconditions.py",
+      "sha256": "696a1e0dc354d25c96ff28d42ccb6cc2fd75aae0b5e409803bf648472a205fdb"
+    },
+    {
+      "path": "src/core/configuration.py",
+      "sha256": "39c3cf2e9fb5209918ee16a7ea29648330df840de490a6880eccb41bf09f9fcb"
+    },
+    {
+      "path": "src/core/data_store.py",
+      "sha256": "50698e3640039b44b88482e8150466b13038ab85ee0bc4ba8dbb45aaef00c477"
+    },
+    {
+      "path": "src/core/gnss_motion.py",
+      "sha256": "64d67cb2ed438104c236644530db0a2f9bf1107a169903d579f741b1883093b9"
+    },
+    {
+      "path": "src/core/gnss_options.py",
+      "sha256": "16ca8a1804dfbba5d9b67a6136c456f3525128ce58b5c0e639ed517c72f6cb1c"
+    },
+    {
+      "path": "src/core/imu_source.py",
+      "sha256": "fc21536c8946e3517969a28cf4364f1f5a042aa99e1aa29e9de295ba91f38404"
+    },
+    {
+      "path": "src/core/lidar_camera_overlay.py",
+      "sha256": "b569906dd83d161489b9eb7cab37b725312e7375e90fc3e7c2842cbaaf619867"
+    },
+    {
+      "path": "src/core/lidar_camera_projection.py",
+      "sha256": "45122613e382af89eaa82b82a35757767c898bb244330de10f6239d5394e565e"
+    },
+    {
+      "path": "src/core/lidar_context.py",
+      "sha256": "3f6de7e2c05aeed417edcf6d4e92453e320237c64f11d50d9dda45fe779f309f"
+    },
+    {
+      "path": "src/core/lidar_observations.py",
+      "sha256": "fc1451b85bd9afcd6ab08278bac70d8a1a04854743a9728fbd2f1068aa634fed"
+    },
+    {
+      "path": "src/core/map_html.py",
+      "sha256": "56bb70b974f841b3a7e0f2368d0de44b7feb36ff026296a760dee51d10fbb996"
+    },
+    {
+      "path": "src/core/metadata_cache.py",
+      "sha256": "b6fad77bb97aff61f607c865c458594e2c0f24f2bcd2fa019afe973d34792618"
+    },
+    {
+      "path": "src/core/metadata_diagnostics.py",
+      "sha256": "b6782d7bbe91adad5f37305a65e5af631ed66f0c8d20053c351b40ed35f04ebe"
+    },
+    {
+      "path": "src/core/observability.py",
+      "sha256": "23a667161da396cce2eb45654186dac959450c8456eb6a8812eb32ea7d549d4d"
+    },
+    {
+      "path": "src/core/overpass_client.py",
+      "sha256": "4c1c6bbd4e88c3a14d1013b80dde68381e72f84f318d04ce518ab8914756c6fb"
+    },
+    {
+      "path": "src/core/pipeline.py",
+      "sha256": "577a339732edd552cb199c9517724435f6ea70d5019a3b207d292eb1c40a3f86"
+    },
+    {
+      "path": "src/core/pipeline_result.py",
+      "sha256": "e1810ed2b2378c0092f59fb048e5e781d6c795361b5a9c2b32d975fa513c49ed"
+    },
+    {
+      "path": "src/core/pointcloud_batches.py",
+      "sha256": "abc27ccc1ea51ab36c89e25b99074b3abdbe663cf1c2dac1cd6e9884d4904579"
+    },
+    {
+      "path": "src/core/prefetch.py",
+      "sha256": "322cf2bb12540a909a27405a4a4050f22edf0b1f6a590c48879d9e8f4c904b2f"
+    },
+    {
+      "path": "src/core/profile_client.py",
+      "sha256": "d38f816333cfc517aace86d1a64cd71eeb9da6c8a6d3fa13983e535a79320dd7"
+    },
+    {
+      "path": "src/core/recording_evidence.py",
+      "sha256": "5f40a92b13e643b2e91ddb35acbbb98a684c4abc8d67c128832a7dbc18751aae"
+    },
+    {
+      "path": "src/core/recording_profiles.py",
+      "sha256": "d827c671214e3cf048f53daa9f40be2021dfffed9c9bedc7d05bd3364dd54d00"
+    },
+    {
+      "path": "src/core/recording_time.py",
+      "sha256": "c4c1acb2f6a686605877b9ea61fcbfe3e93af1ad045032c7761aac0da321725f"
+    },
+    {
+      "path": "src/core/rosbag_backend_client.py",
+      "sha256": "56b6d6d31cf7e6d79dba0e8af479a34177cac66628dea13be7a5b9f7fbef9c46"
+    },
+    {
+      "path": "src/core/run_aquisition.py",
+      "sha256": "6a926ede80a02f342f7a29529f8d619559e0b3c7257090f5342115dd38bb0020"
+    },
+    {
+      "path": "src/core/run_jobs.py",
+      "sha256": "dc7d533eb8a17b109eda63f540fdba095d595c4fce9dbbe94800a27831f6c8d6"
+    },
+    {
+      "path": "src/core/run_plots.py",
+      "sha256": "511270cbf2971eb0253c161f2322e6bd50c2a9faba5121e242f609a5a7b54dd1"
+    },
+    {
+      "path": "src/core/sensor_controls.py",
+      "sha256": "0479df0f4e04e8a25ee1659535face9b2a9239ca220c06d19c3ab1891036a4eb"
+    },
+    {
+      "path": "src/core/survey_consistency.py",
+      "sha256": "998f72d2a4efc89fc11d1c56861d6a8f9c181a7465d054d607cf6565b9017716"
+    },
+    {
+      "path": "src/core/survey_inputs.py",
+      "sha256": "575d33871525e5ae318b20d062bc46dcd099502800418feabd7657ed0e186eed"
+    },
+    {
+      "path": "src/core/survey_metrics.py",
+      "sha256": "6d02d696385c21764af17df0ab0e798cba1d41ae56744aeb45f1c5b122aaa00e"
+    },
+    {
+      "path": "src/core/survey_studio.py",
+      "sha256": "f2707e4325f04c9c99be24d856d18c842b4427ce1b05d2103514bbf2dd40c465"
+    },
+    {
+      "path": "src/core/version.py",
+      "sha256": "e22dbe8b6d12abfa59ddfc0223b7496a1c166bbb806fa21dfdb651b6c731c25b"
+    },
+    {
+      "path": "src/core/web_analysis.py",
+      "sha256": "a1c461b66ea0db5ddd982e1d624b7814e64ebf276de62d21392a56325ab39bf5"
+    },
+    {
+      "path": "src/core/web_progress.py",
+      "sha256": "2e897a051d545dcbba4d56f6dc19c91783acee8e5eb97dcd1c3a22487a9f3265"
+    },
+    {
+      "path": "src/core/workflow_contract.py",
+      "sha256": "8865d9ba235b1babdd9133f230a4767f6a5618840f087b1beeec9662d05933fe"
+    },
+    {
+      "path": "src/exports/excel_template.py",
+      "sha256": "2b2b4908b6fbc9de2fc9d3321b03592b9de47902804c9117f9e7bc73abb4afa2"
+    },
+    {
+      "path": "src/exports/laz_export.py",
+      "sha256": "34e91e419e8a3c7c01211dda970ac6251c84a147fb7d3c069863e4893cdbdd15"
+    },
+    {
+      "path": "src/exports/survey_plots.py",
+      "sha256": "ca4614e643eb2117949e42129fc3df0a16fdf48282e90c02543bcad62bb43417"
+    },
+    {
+      "path": "src/exports/write_results.py",
+      "sha256": "a06baf748012b065530f6b04a3ef255637509ce5ebb59021b8ee5b31b72ba5e8"
+    },
+    {
+      "path": "src/plots/__init__.py",
+      "sha256": "8d8f22bbfd811c00ab273fd02b08381c78c21a3dd0e1280e167f9ff03fe3dcdc"
+    },
+    {
+      "path": "src/plots/camera_panels.py",
+      "sha256": "3354deb1b49c5175fc2c92bb6f68d583c14b4fbd39e855e49c6f1a7d472c2c68"
+    },
+    {
+      "path": "src/plots/gnss_study.py",
+      "sha256": "7628f3dd97a9bea9c22ea6b968560735cc3e890b5248d1ecbeb91489de67c514"
+    },
+    {
+      "path": "src/plots/image_plots.py",
+      "sha256": "8482239f5f6b5d191515f772b69b5a2dff7614225872e71616047a34b55a874c"
+    },
+    {
+      "path": "src/plots/lidar_plots.py",
+      "sha256": "d90d517c5757554bf401c556ae341bd3147f638673672a67fa7d7a02110fe068"
+    },
+    {
+      "path": "src/plots/lidar_viewer.py",
+      "sha256": "9baad92c65c95ca612243d4a62f7dc41e57976b10b0c38bbb104a09b65ce2ae3"
+    },
+    {
+      "path": "src/plots/map_plots.py",
+      "sha256": "3dc824582670a20446580a90b250b9d4695cee1c55bc12cdd05cf99ffcb4e1dc"
+    },
+    {
+      "path": "src/plots/mixed_plots.py",
+      "sha256": "f8cb32913aec09b4fb37db247c1ca37cd2c641ae86a2a57b1bd8b3db3be64a36"
+    },
+    {
+      "path": "src/plots/over_time_plots.py",
+      "sha256": "dd6f332d73927138401f8ad9e78574507258ed946400eff220af066af741a86d"
+    },
+    {
+      "path": "src/plots/route_traces.py",
+      "sha256": "36750a1cf44d5c092c324ebc2c665866254e6c861c9061d2449e9eec428b2d0f"
+    },
+    {
+      "path": "src/user_interface/config_ui_tk.py",
+      "sha256": "41a681e48f8bf16e10e398a08abcca4764fc3f90a9ebbd4e3fe6203c4be9e655"
+    },
+    {
+      "path": "src/user_interface/time_fields.py",
+      "sha256": "d091cad64037086c39b388465556e02e099a6aadad724dc2f1855ed846d18e2d"
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/utils/topic_utils.py",
+      "sha256": "068ce9a65a5ffd60c9d577f45e2aca4eb0aeefea1e421c99751e88f71e037814"
+    },
+    {
+      "path": "tests/camera_page_fixtures.py",
+      "sha256": "e98e667844f0a9038897d92695d353cf1bf6d43975535a0cdde90a5e43cf21ad"
+    },
+    {
+      "path": "tests/lidar_fixtures.py",
+      "sha256": "cd1710d4d5a5c57c4c7b0ac9196d33966093ed6a74fd7b8a3b4ef00b3febbf70"
+    },
+    {
+      "path": "tests/test_api_formats_contract.py",
+      "sha256": "697e326885f0d41a1ee0f915826e95801bab743b35e5ca91a54570fc77c247c5"
+    },
+    {
+      "path": "tests/test_boris_access_benchmark.py",
+      "sha256": "6515a138464e2a4439d5fc6f142cab1a6258668ffb06a017d71bb6a8aaeb2fcc"
+    },
+    {
+      "path": "tests/test_boris_profile.py",
+      "sha256": "5f52427340bd7e8ac6572b8c073de28a2cfb654fc55b6c997fad9d3a1aa784d7"
+    },
+    {
+      "path": "tests/test_boris_retrieval.py",
+      "sha256": "5293257e508483fe242230286e7bd5b87d08936d92916cd47d2754cadb8956f1"
+    },
+    {
+      "path": "tests/test_boris_survey.py",
+      "sha256": "77959267f419b98bf7bc404c024e37f8e46475d64454dcd9e775f3c9d4bb8a45"
+    },
+    {
+      "path": "tests/test_camera.py",
+      "sha256": "035d0f2cc5c2e20ae9bfc19dc0f0fdea23a97a1476924d3b3281370bf3bf3b68"
+    },
+    {
+      "path": "tests/test_camera_pages.py",
+      "sha256": "59d5155530f5fb494044690070a06d94210aebdd0803051dcc9ff82650ab64d1"
+    },
+    {
+      "path": "tests/test_camera_windows.py",
+      "sha256": "ebb6d9b3906ec005a216ae006db333a4c6f49790583f7744c40e651f881f9335"
+    },
+    {
+      "path": "tests/test_download_robustness.py",
+      "sha256": "15fe3216b0295e218eb66a5c889cd7e0c16835072d84bf2a590f60977fbcc954"
+    },
+    {
+      "path": "tests/test_excel_exports.py",
+      "sha256": "862931608fe52aa130bdd0a9ae0dd75ca80005222853324cb61616ab019bf2f8"
+    },
+    {
+      "path": "tests/test_gnss_motion.py",
+      "sha256": "924270da4025e3f8ba53d1880cdcd6b00eda4673cb668706ec07977d5735bb15"
+    },
+    {
+      "path": "tests/test_gnss_options.py",
+      "sha256": "ef2b5b9afeef3674184473d92cf6563eb7dfca4fddfa84438d6e9e7a1104dd6e"
+    },
+    {
+      "path": "tests/test_gnss_recording_time.py",
+      "sha256": "349943c855bfbb53c808be0922bac7b3221aa5fc0bcfd4eaca604332e7e13378"
+    },
+    {
+      "path": "tests/test_lidar_client.py",
+      "sha256": "4b40413e0959354b041f1b1a2b2769023a5d0dd95ce412391e38afa2883e26e8"
+    },
+    {
+      "path": "tests/test_lidar_context.py",
+      "sha256": "bb670f5a5f9040dab3302039d12023aeead26817b113e783b3d4a442d9519be9"
+    },
+    {
+      "path": "tests/test_lidar_observations.py",
+      "sha256": "2a68ee263f12706bb4adb9bccba66c3cd250e087cfa6c9b132a75934b4b46272"
+    },
+    {
+      "path": "tests/test_merged_data_store.py",
+      "sha256": "31ca91aa2f66450328db24c4bea5f287511493815e6a83b283624cc41962e8aa"
+    },
+    {
+      "path": "tests/test_metadata_cache.py",
+      "sha256": "cd3892b7049077a5eab3ebbc24db3c0f09bf4c3c1253994c7ad7f77e0db1c5bd"
+    },
+    {
+      "path": "tests/test_metadata_diagnostics.py",
+      "sha256": "240651f487ab0ac1e59e43a46f28bf14763098be84a26a5a24bec3e19d624e87"
+    },
+    {
+      "path": "tests/test_module_version.py",
+      "sha256": "0db090cd51bf6c33f211a23cd3e8d3633a55dc11c7deb94b8ead57ecf03b4503"
+    },
+    {
+      "path": "tests/test_observability.py",
+      "sha256": "c132f86a80266ceb13b33e9c361deb69e60a07ea9e074a23bd864649ac4013a1"
+    },
+    {
+      "path": "tests/test_paper_methods.py",
+      "sha256": "548e358b969bc6e35facdfed648aa813e1f8c487c4c6d761ec78eef13987d663"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "sha256": "05b51d08dc4aeb0e8f4e653b00c2ec8bdb502f6510fa7bf3683e388d7ec9ab00"
+    },
+    {
+      "path": "tests/test_pointcloud_batches.py",
+      "sha256": "683e3e73424bb1395ef14fe1b21445f506a20c683028e57fb73428e5449afc49"
+    },
+    {
+      "path": "tests/test_public_camera_detection.py",
+      "sha256": "a2b20079e2f4c6691d0d02daa1305268e89c92105004f3403198b2aa0d0a3686"
+    },
+    {
+      "path": "tests/test_recording_evidence.py",
+      "sha256": "bfb9bccc8ef28c817e8a8c12808d928b638c548eeb788592c8d8d21f5db56d46"
+    },
+    {
+      "path": "tests/test_rosbag_backend_client.py",
+      "sha256": "6e8590c5729dc5aa762d85324801f13f15b4677503e53ca79b832950b022dd7f"
+    },
+    {
+      "path": "tests/test_sensor_controls.py",
+      "sha256": "90163be4a9536e593edefb31a5ed3b6caf0e3f9395d36e4a68c0f6574a10da9b"
+    },
+    {
+      "path": "tests/test_source_rate.py",
+      "sha256": "d83f766852d869a9df58405e6e804beb33cc3aac097deff96c1906abce362bcb"
+    },
+    {
+      "path": "tests/test_survey_consistency.py",
+      "sha256": "ac9c03e3e9e1ff955be0a98845c00a0910cb01c052ada8198904af0c69e46e46"
+    },
+    {
+      "path": "tests/test_time_fields.py",
+      "sha256": "0abe265de4fdad26dd9bd84699be1531c02cd9f78a81341ded353018ef617eae"
+    },
+    {
+      "path": "tests/test_timestamp_ns.py",
+      "sha256": "20afdef389718be61bea40e3385305ce661fb9b4ef6f2f9492c593b2b2cfffd2"
+    },
+    {
+      "path": "tools/capture_environment.py",
+      "sha256": "8bcd55c5f29945c13d767157031442cb030b583db641ba69892cecf29c7a6a3a"
+    },
+    {
+      "path": "tools/wiki_translations.py",
+      "sha256": "a4f9ae42b3d6640d67fec33f7aa889df2c6c89beaff791e60e5bd435d6eb12ce"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "c58a749f70f5e1ba5394ebcdbfcfa02fa938c4a173d8e41e6c476a7c8b2acddd"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "c8a032c1e442a28bea954382255f7b21b54f503634bb382d2e8b75c049a6508f",
+      "bytes": 276
+    },
+    {
+      "path": "CITATION.md",
+      "sha256": "6998316ae8e5c032379fa16bfc7673aa42b67425c8ce587ae66f03514d5d7270",
+      "bytes": 1348
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "cf9cac788b32651003e88295c854fa7bb8ab28cbe2eb985fca50e15a4ad0a58e",
+      "bytes": 473
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c96ce56dd17dcecf79af7b2b1b04de3dae2cb5535caf1dbe456265af6f200544",
+      "bytes": 1710
+    },
+    {
+      "path": "README.de.md",
+      "sha256": "33fe933ff8f8e5ec55ac7c59a89385c2f26a6bbb87356b72225a31d466ae36cc",
+      "bytes": 2364
+    },
+    {
+      "path": "README.md",
+      "sha256": "8b520927937312d0b0b524ecd00d56b0811b98e70b71c661e47a08e0c3e890d6",
+      "bytes": 3127
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha256": "44bd3e3cb103ff8bf01fafe658a71f0daeca3c70cd6dab3c702715cd735f1ada",
+      "bytes": 1106
+    },
+    {
+      "path": "VERSION",
+      "sha256": "c58a749f70f5e1ba5394ebcdbfcfa02fa938c4a173d8e41e6c476a7c8b2acddd",
+      "bytes": 7
+    },
+    {
+      "path": "compatibility.json",
+      "sha256": "160023b4ac26bde3221af21906264a0a452aef7057c3b34464e88dd35f54a44f",
+      "bytes": 1822
+    },
+    {
+      "path": "config/config.yaml",
+      "sha256": "2528428f82c3149f2ed6947761b3c004d34d6689e70bf405771e2e896cd451a5",
+      "bytes": 741
+    },
+    {
+      "path": "config/plot_sub_configs/plot_route_map.yaml",
+      "sha256": "dfb3a6f4d5247a289d6a0c1da3f0fd9816051372756090f9c7e642fe28dbd14e",
+      "bytes": 39
+    },
+    {
+      "path": "config/preconditions/preconditions.yaml",
+      "sha256": "55a2797489e6bd293acbe0a9c9eec542508733f6cc2dc7a45f43a11bf1e4c0e3",
+      "bytes": 2688
+    },
+    {
+      "path": "config/profiles/a_swarm_model.yaml",
+      "sha256": "0081f8152a649c777420ce76974b315c22921683e146b7fc3d505b0c0d0fe3b3",
+      "bytes": 4028
+    },
+    {
+      "path": "config/profiles/base.yaml",
+      "sha256": "5c78323d7899bc614747757bec1e2df4dd2332fcba7dd5f4c78432dbb4c5f443",
+      "bytes": 4005
+    },
+    {
+      "path": "config/profiles/boris_kluge.yaml",
+      "sha256": "5c1d512160545b0daf6f1ef3a893e9e9bd1725babc1e65a1488e5993fafbe379",
+      "bytes": 3326
+    },
+    {
+      "path": "docs/README.en.md",
+      "sha256": "59fba8d460c7c9c7ac69b216a2265b90affbfa0d221f478fce373b8fbab28ab8",
+      "bytes": 2906
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "557eac044f4057ba7cb5f8fa52dff7e1a9432b478a115b2cd1b81c2b04d4686b",
+      "bytes": 2814
+    },
+    {
+      "path": "docs/assets/illustrations/camera-playback-flow.svg",
+      "sha256": "05b20ff8449ac0cad08f844b52cff9acb2a3d3325debd097f0bdf01bfa8afedc",
+      "bytes": 4950
+    },
+    {
+      "path": "docs/assets/illustrations/configuration-contexts.svg",
+      "sha256": "ca034706bac8e270faec1a12bab78829ee9735bc64c3a5906ab15d69fb34bf5c",
+      "bytes": 3663
+    },
+    {
+      "path": "docs/assets/illustrations/exact-message-references.svg",
+      "sha256": "f50acbb6b3b907784c6ff79297008268268326ae06e1fb1ada79695ec56a8d96",
+      "bytes": 4163
+    },
+    {
+      "path": "docs/assets/illustrations/excel-update-paths.svg",
+      "sha256": "09a6b0fc1e1fe0e04af26beeedc5bf0d3bfc5eb99372b7b58a16986a825acd9c",
+      "bytes": 4409
+    },
+    {
+      "path": "docs/assets/illustrations/gnss-route-flow.svg",
+      "sha256": "f130acf77f0bf4e799f6d088dd061db77cbabb2e77c9350f6b45eee08ff93619",
+      "bytes": 5836
+    },
+    {
+      "path": "docs/assets/illustrations/http-client-lifecycle.svg",
+      "sha256": "a9785acf3e1e346a5baf2c8022d41c4af37703b4635bf5981a2077bb7787642b",
+      "bytes": 3999
+    },
+    {
+      "path": "docs/assets/illustrations/lidar-geometry-flow.svg",
+      "sha256": "1eb46d1333d8145630162cd968c400574f5ee98a2c6dc874b1efefb737a6aca7",
+      "bytes": 5006
+    },
+    {
+      "path": "docs/assets/illustrations/output-destinations.svg",
+      "sha256": "50e65f8096fb833ebfb786f11bb8e3d26cc020d2217cddebe3d5a98c7ee0d525",
+      "bytes": 3605
+    },
+    {
+      "path": "docs/assets/illustrations/pipeline-results.svg",
+      "sha256": "04141570cac0247058ab3fa91411151760c5cbfa806716a45eab9287ca60dfdc",
+      "bytes": 5787
+    },
+    {
+      "path": "docs/assets/illustrations/quickstart-flow.svg",
+      "sha256": "267cd9226766a057747178bf0ae480bb3c41e2f1d66be271ad39803bc2c64ba6",
+      "bytes": 5210
+    },
+    {
+      "path": "docs/assets/wiki-tables.css",
+      "sha256": "05db698c1850f5879ec2c2835f402b26a308115abb820836c5eb68c0a0982cd4",
+      "bytes": 1053
+    },
+    {
+      "path": "docs/development/getting-started.en.md",
+      "sha256": "c15cf1479feb833ef47878596c97857aa037750de4501067903ec1b6e595a17d",
+      "bytes": 4787
+    },
+    {
+      "path": "docs/development/getting-started.md",
+      "sha256": "60587b16d38cbbc997fdca6e8a2c03469a8fd5f9db4b36c29de7b4d253beeb07",
+      "bytes": 4711
+    },
+    {
+      "path": "docs/development/versioning.en.md",
+      "sha256": "c79a38e141c7066b55d0f6a46451a76a60622e357c3ec2d686cd136b9283abff",
+      "bytes": 2883
+    },
+    {
+      "path": "docs/development/versioning.md",
+      "sha256": "3d1ef4f46e456e811861960a896343deb38f3f21803d27efe4d8063e1fa4f8d7",
+      "bytes": 2875
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "sha256": "7b8caae46bb55f1689494d0aff3bb2f6cce030396193d16fd0a1de3e988665e6",
+      "bytes": 7497
+    },
+    {
+      "path": "docs/operations/api-compatibility.md",
+      "sha256": "10ca08a6433a874da0c8421a53379dd9b99502ba6906ed30dbaf8c10acbbf546",
+      "bytes": 7591
+    },
+    {
+      "path": "docs/operations/api-formats.en.md",
+      "sha256": "48b35925b475915e7d890f6cdfaf8aa5f0f8f47785ce3d1dda5a71905bfbf61f",
+      "bytes": 5780
+    },
+    {
+      "path": "docs/operations/api-formats.md",
+      "sha256": "c8cc03bf6dfbc62f2a71cb5dcff4c82f3a737fe10f4b716812b0c4c072d8c00c",
+      "bytes": 5760
+    },
+    {
+      "path": "docs/operations/diagnostics.en.md",
+      "sha256": "818e59a82c9cc274d83528b37cb2544f0b6ff10774da13536cfc2f2e4b8c011c",
+      "bytes": 2250
+    },
+    {
+      "path": "docs/operations/diagnostics.md",
+      "sha256": "db1cfbf2c8f6288acabbeff1fe39a53ceca36a248441c7eee3cea33e72628101",
+      "bytes": 2148
+    },
+    {
+      "path": "docs/operations/documentation-site.en.md",
+      "sha256": "dc61b67451dc3d109974d537b01fff108653382b9447b718fba045c3b2a3e3ce",
+      "bytes": 3170
+    },
+    {
+      "path": "docs/operations/documentation-site.md",
+      "sha256": "208640c1b04c7e1d8d23cd7972f20c456cbdfd344e420dbca076620ba05fffe4",
+      "bytes": 2999
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "sha256": "57e2a292ca47698955e4a3e99b2a5a29eec81ff45351ca4aefddb0fbe5798a4e",
+      "bytes": 9097
+    },
+    {
+      "path": "docs/operations/http-client.md",
+      "sha256": "fbb92badb51b65b730c7fe4a332e6cea7c2cefbb0e300ad09beea8ea847fc5b2",
+      "bytes": 9200
+    },
+    {
+      "path": "docs/operations/pipeline.en.md",
+      "sha256": "788bdc9caf0cca92afdbeef0914bc4c31a760748cd9970e4b46c021874ba9772",
+      "bytes": 4862
+    },
+    {
+      "path": "docs/operations/pipeline.md",
+      "sha256": "b881f5d67fd76abf33fe8f37eeb12731909b875e3fa591538af3d8c4394c0ba6",
+      "bytes": 4821
+    },
+    {
+      "path": "docs/operations/repository-validation.en.md",
+      "sha256": "444f4772a74e6edf83a5d4024b68f8ab6d0edf3159ce186d5d15fc4e7ae0eceb",
+      "bytes": 4297
+    },
+    {
+      "path": "docs/operations/repository-validation.md",
+      "sha256": "bc704c2a34ba6a9219317e330ec419e6781af8e40cf452821a739cedd9625dd0",
+      "bytes": 4160
+    },
+    {
+      "path": "docs/reference/python-api.en.md",
+      "sha256": "883949db71de352cc3c82b9a77783856dba4872a436550baa11ded2e66bb99b3",
+      "bytes": 4511
+    },
+    {
+      "path": "docs/reference/python-api.md",
+      "sha256": "e37f42d794824086ee3cc4c0993709d8f43569ad9e0ab0ccfde069a693755705",
+      "bytes": 4709
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "sha256": "2ebe253ecfd13b95cb2437706103ac3f58c95cf5796f38ca50703862d6842a2a",
+      "bytes": 13987
+    },
+    {
+      "path": "docs/research/reproducibility.md",
+      "sha256": "71023f7e11a5da5067da520be966dd5e1548daf1bef02b07b42b4eb8ee8cf6c5",
+      "bytes": 14079
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.en.md",
+      "sha256": "1d7a40410541e6d1fa75ee2d6e16982ab49d0b552de42af3bf530589e782c7ce",
+      "bytes": 2911
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.md",
+      "sha256": "4572ef163b2863436ca02290ceb5f8286209de586d09924dc3fdf83851e5636b",
+      "bytes": 2898
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "sha256": "c56f066d66d42fd06e0d507ec32b712fd568e0713fdbdbae9da5072fb45241e3",
+      "bytes": 9984
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "sha256": "a20f21db37c1b4d8350f6a6f37f984dcdab8a1219aec18e090ccecdd530e0bfb",
+      "bytes": 10448
+    },
+    {
+      "path": "docs/usage/configuration.en.md",
+      "sha256": "4183c9a3056611917fe84cfb743cc31e01008b3ab14f05529e2c2679b8bdbf65",
+      "bytes": 16908
+    },
+    {
+      "path": "docs/usage/configuration.md",
+      "sha256": "4c08ad9c24035679396168c557a7cfa320055c1c6ac9ef4a8045ce09f17bc2e4",
+      "bytes": 17147
+    },
+    {
+      "path": "docs/usage/excel.en.md",
+      "sha256": "0be58c0a6a2742b83b624691eb4fb19754b5ee2664aae444a876929cfbb1a4d3",
+      "bytes": 8138
+    },
+    {
+      "path": "docs/usage/excel.md",
+      "sha256": "103198c479c3a2531e3ecded36d48e76ae9cfaba0ccdd77112dc9166f38cd6b8",
+      "bytes": 9032
+    },
+    {
+      "path": "docs/usage/glossary.en.md",
+      "sha256": "98c7def7e2f65ef7bc175ca2a4f2b3e7b1791c65a3833d846d2731ed5a3f5c57",
+      "bytes": 3326
+    },
+    {
+      "path": "docs/usage/glossary.md",
+      "sha256": "50f60d80b289d4aeee02dbb9c345688c2c011183141d029a02fe70657a001a67",
+      "bytes": 3415
+    },
+    {
+      "path": "docs/usage/gps-route.en.md",
+      "sha256": "4eb85f40c12ab9ad4b278560b988e0c310d5eeee4ae1e958ffc6eb746b8c8118",
+      "bytes": 4935
+    },
+    {
+      "path": "docs/usage/gps-route.md",
+      "sha256": "5657611f6f8663fd6e4c25fca2d2f4ad12cc175abb3972332ddad2ff09a8de07",
+      "bytes": 5165
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "sha256": "7fafe9be8b0c70dc0e6e84eb490c60f6e4a5f5f06267a9c4dc855ee32ac19112",
+      "bytes": 6445
+    },
+    {
+      "path": "docs/usage/lidar.md",
+      "sha256": "1d52842a096b9f202329ad809e91e84dc9e5c2fe284f4c17709efd45e76f710e",
+      "bytes": 6556
+    },
+    {
+      "path": "docs/usage/outputs.en.md",
+      "sha256": "e456c636fd8f5978a61502de3721f310b9c9b14f6e131db8a81f478832ca539a",
+      "bytes": 5342
+    },
+    {
+      "path": "docs/usage/outputs.md",
+      "sha256": "9670f4b72ca00ffc644e8d00554c29f5116d3fe60c7e7c81a051f27a3c3c2afe",
+      "bytes": 5404
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "sha256": "4a85e3a600aee54adf334371dc80f9e4ba9438cf28af86a25039be58971836a7",
+      "bytes": 8009
+    },
+    {
+      "path": "docs/usage/quickstart.md",
+      "sha256": "f671e9087ac9845d4b8921af353ecde150e148ab489de04d22d096e3cc9b95fd",
+      "bytes": 8440
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "sha256": "475144fac90b2efd7ccee0de885c34808cb451886e174e166b737c9ae1a48261",
+      "bytes": 5188
+    },
+    {
+      "path": "docs/usage/source-rate.md",
+      "sha256": "8b0d34c046b36b0b0daf75631de5968b27e04579afb3ecaeb2d04b17f286bc32",
+      "bytes": 5480
+    },
+    {
+      "path": "docs/usage/troubleshooting.en.md",
+      "sha256": "20be0001afdc66038278dfbc65ecf058166ae665743465033ad2b8cdc403c09a",
+      "bytes": 5323
+    },
+    {
+      "path": "docs/usage/troubleshooting.md",
+      "sha256": "5f490f18e9a735c5dc4b7349b45b21977d33ffa3d2cd34cd37c34dbf4eb7bc4f",
+      "bytes": 5452
+    },
+    {
+      "path": "mkdocs.yml",
+      "sha256": "05ae111e4b8e163ed8a8907b05d48191406b50a6cdc0d411b777a0ebfba807a5",
+      "bytes": 4338
+    },
+    {
+      "path": "requirements-docs.txt",
+      "sha256": "efd8bd7580291d614cbcd153de41f5380e316980326279ea317421fed63e4dc2",
+      "bytes": 194
+    },
+    {
+      "path": "requirements-headless.txt",
+      "sha256": "ad57892b3837b1e3af5263b47f296e59d42a4ff42bb9a9a4d22f3d16ae47c3f9",
+      "bytes": 257
+    },
+    {
+      "path": "requirements-test.txt",
+      "sha256": "8f5e19ec5139289929e85c9339791120d2d14e11712a2127c9b77ffd353d594b",
+      "bytes": 170
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0139e36af9a8d1f31f9a7afdcb7415eb1af4c9af7b0b8912e2d15dffc4a7a838",
+      "bytes": 435
+    },
+    {
+      "path": "scripts/assemble_survey.py",
+      "sha256": "4319fc8efbb767394406ce155763f1d8665ea1c6be075b9ebe45a6d39cb204a3",
+      "bytes": 8596
+    },
+    {
+      "path": "scripts/benchmark_boris_access.py",
+      "sha256": "f082e2c8924a47c2cd1f1eb348323721c5e9d6992cc6cd4c7714676144684665",
+      "bytes": 18408
+    },
+    {
+      "path": "scripts/boris_survey.py",
+      "sha256": "fc9b982d7572b6b49d2e981b853524a2933e0250d9b645748b413ff3e8f5799b",
+      "bytes": 22302
+    },
+    {
+      "path": "scripts/bump_version.py",
+      "sha256": "101a99ab1f12552422cf8a02dd517f0d11db05c1a8ab952988300bd070f06b01",
+      "bytes": 1010
+    },
+    {
+      "path": "scripts/check_boris_browser.py",
+      "sha256": "ccdafa507b4544930e9e32bf73094b69ec79a0027c402f39a79e2d2310d2f93c",
+      "bytes": 3231
+    },
+    {
+      "path": "scripts/check_boris_integrity.py",
+      "sha256": "28452f8f66bb18686d8695a17a39338196649f7186f0fbc0a325218decb65542",
+      "bytes": 7004
+    },
+    {
+      "path": "scripts/check_boris_pairing.py",
+      "sha256": "902c95261658f5f1fe111810eb6ce465f4f21cb17f76206d91cab286107c6504",
+      "bytes": 2999
+    },
+    {
+      "path": "scripts/check_boris_retrieval.py",
+      "sha256": "e349ae62e79316f9df7690b633e59bf67ffb1e9633fa5a2b77602f4ad5b47b0a",
+      "bytes": 8261
+    },
+    {
+      "path": "scripts/check_boris_selection.py",
+      "sha256": "56ae7610b7376ba0804f3e387f8482b396fa19bd8b54083a40772fa203c89531",
+      "bytes": 8854
+    },
+    {
+      "path": "scripts/check_boris_storage.py",
+      "sha256": "db6295fef4b7aff794f3782689b6a0314483448b4cc7917c3e9bd151b5219d34",
+      "bytes": 11445
+    },
+    {
+      "path": "scripts/compare_survey_gnss.py",
+      "sha256": "06b7f1692a5e988062e1f7c5884aa189f7b0e691505f5e4b0650427cff1d4aa5",
+      "bytes": 9058
+    },
+    {
+      "path": "scripts/create_excel_template.py",
+      "sha256": "2b5fa4f95bc136d4dbda0880b8d48a7ed16f3e270ea337e89ffc09ab0d63e62f",
+      "bytes": 1189
+    },
+    {
+      "path": "scripts/export_lidar_frames.py",
+      "sha256": "46633eefc3f531c46a4516b27445764e7bca42eb1d66ae30d705b481d0632a16",
+      "bytes": 5020
+    },
+    {
+      "path": "scripts/fetch_boris_retrieval.py",
+      "sha256": "7db09981cb2e69f7d4d6b040437c09f55d29982caa52d7dda56f0e114c1903a4",
+      "bytes": 4497
+    },
+    {
+      "path": "scripts/fetch_survey.py",
+      "sha256": "0e044f18e5adec247a7c11e4370eb66f2fa89dfcadfadc52782f37d1d96a4a72",
+      "bytes": 4352
+    },
+    {
+      "path": "scripts/main.py",
+      "sha256": "8200418e9e8be84eb45cb39807c727e2579293e677e12c272af549406e3b6e0a",
+      "bytes": 4058
+    },
+    {
+      "path": "scripts/main_local.py",
+      "sha256": "e43fa5135da1abb32a20b567ce2ca0d04ab0a35582474313cd7320369229e765",
+      "bytes": 2949
+    },
+    {
+      "path": "scripts/paper/__init__.py",
+      "sha256": "aa8675ff7b388cd6727a4a8ea6c3a74daf8accad44ad839d5a6f93c1356275a3",
+      "bytes": 208
+    },
+    {
+      "path": "scripts/paper/camera_samples.py",
+      "sha256": "33f5f7e04f7d270c9a682555730199b2106fc7581f58286b0f4812cb32b3be68",
+      "bytes": 4925
+    },
+    {
+      "path": "scripts/paper/inventory.py",
+      "sha256": "a35c6e7d66151afe5cbd8a823ffafbe0ece6924dca54db5e9c3f9e7deed44e68",
+      "bytes": 7199
+    },
+    {
+      "path": "scripts/paper/overlay.py",
+      "sha256": "3e7df561fc977023eb3fe5e174ba3715446aff19d55c0e78dee929e199b1679c",
+      "bytes": 3939
+    },
+    {
+      "path": "scripts/paper/plots.py",
+      "sha256": "d9e6653ccc9d95c4860b5dba447cd955714c207f5f168082ddfbc528265417da",
+      "bytes": 9367
+    },
+    {
+      "path": "scripts/paper/repetitions.py",
+      "sha256": "98a6a52cd609d7c37eb1d48b07b2fe82cef60349dec0a59aa18734fe0fe51da8",
+      "bytes": 3233
+    },
+    {
+      "path": "scripts/paper/storage.py",
+      "sha256": "c7d12261143f4627808748905f90ca49f4bab035a626505df49c2d2e3e99a12e",
+      "bytes": 4856
+    },
+    {
+      "path": "scripts/paper/trial.py",
+      "sha256": "423fcd05d99035b7d4844087f42dea672449a10bdce76276876a20cee53f2e08",
+      "bytes": 8476
+    },
+    {
+      "path": "scripts/summarize_boris_access.py",
+      "sha256": "b485e16681a670ef554267234b3d2bc6ccb144fc8dcb74fe62fae017f04eb40c",
+      "bytes": 6373
+    },
+    {
+      "path": "scripts/survey_workbook.mjs",
+      "sha256": "7bd9fa652c6c0ad85ee80eec4ef7d27526f9f8936268d61b6b950224cf5f62ce",
+      "bytes": 10385
+    },
+    {
+      "path": "scripts/verify_survey.py",
+      "sha256": "c8dfaf417ab676224557ed5bd5fef187b32648b7c21e194fda9d0349bc41d1f0",
+      "bytes": 4305
+    },
+    {
+      "path": "scripts/web_worker.py",
+      "sha256": "2e99a6ebe3642977f6c950d5e0a9cc6427d217e88613394a19b5b6d884da380f",
+      "bytes": 1447
+    },
+    {
+      "path": "scripts/wiki.py",
+      "sha256": "fa23b022ae7b610c4e4004bf4e17bff5cf93f31513960777123043529affe5f0",
+      "bytes": 1174
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/core/api_artifacts.py",
+      "sha256": "20af5e7c80c3bae4e22680b619dc5d1b2807c3a4e9841070f12f83bca6bf1608",
+      "bytes": 4918
+    },
+    {
+      "path": "src/core/api_formats.py",
+      "sha256": "88f4804959b86629f8a1f976cf517664e5e3a589e5d2bbec512d12f3b9dcb50e",
+      "bytes": 9893
+    },
+    {
+      "path": "src/core/boris_retrieval.py",
+      "sha256": "88ead003d13ea5078026aaa47f1a759d703aa8b4ee3183d63bdc9c5be9774117",
+      "bytes": 4938
+    },
+    {
+      "path": "src/core/calculations.py",
+      "sha256": "8cdfa8c7ac018efb6062f44fbecd0086852383911ef46d6d97c637bcb03b3acf",
+      "bytes": 6440
+    },
+    {
+      "path": "src/core/calculations_local.py",
+      "sha256": "ccaba7b6d77cfaf980b2a2901cc19dd581e25c64dfbaddd445a70de63b824366",
+      "bytes": 692
+    },
+    {
+      "path": "src/core/camera_annotations.py",
+      "sha256": "88bd7fb7b15dd91e845c2b85a477434a87958d8538a51cf07f365f494e160311",
+      "bytes": 2390
+    },
+    {
+      "path": "src/core/camera_companions.py",
+      "sha256": "8d7c831e1848cf2d43dd6aab9e4c34688835ecbc46d638bf9cdc11c59774e544",
+      "bytes": 11364
+    },
+    {
+      "path": "src/core/camera_context.py",
+      "sha256": "4882a9687226e00c8adaaf9d576018ef73f254c20bc1b4faacac0c75f008a0d0",
+      "bytes": 8151
+    },
+    {
+      "path": "src/core/camera_detection.py",
+      "sha256": "c12461caf4248269c6cfe7f7c7f4a24e33d36adceececc4c253379c2964248bd",
+      "bytes": 9207
+    },
+    {
+      "path": "src/core/camera_frames.py",
+      "sha256": "21e6b4f9358157608a78f19f9e6cd17f62281cd97f5027c5d9d3c84b835742e9",
+      "bytes": 5661
+    },
+    {
+      "path": "src/core/camera_pages.py",
+      "sha256": "a21e0f30066234e508d796a316091cfd748610c09c7afce4927af6083aef425e",
+      "bytes": 16273
+    },
+    {
+      "path": "src/core/camera_stream.py",
+      "sha256": "3bbdc32962a04c5a91048ba7d451bdd7c2c4f1be4faee1d05fc23c2e20eb94f4",
+      "bytes": 13935
+    },
+    {
+      "path": "src/core/camera_windows.py",
+      "sha256": "e03c65106715186cdf018186dcd97110190e6c633603cd89dd0431a1934c1b20",
+      "bytes": 1483
+    },
+    {
+      "path": "src/core/check_preconditions.py",
+      "sha256": "696a1e0dc354d25c96ff28d42ccb6cc2fd75aae0b5e409803bf648472a205fdb",
+      "bytes": 2997
+    },
+    {
+      "path": "src/core/configuration.py",
+      "sha256": "39c3cf2e9fb5209918ee16a7ea29648330df840de490a6880eccb41bf09f9fcb",
+      "bytes": 12852
+    },
+    {
+      "path": "src/core/data_store.py",
+      "sha256": "50698e3640039b44b88482e8150466b13038ab85ee0bc4ba8dbb45aaef00c477",
+      "bytes": 4565
+    },
+    {
+      "path": "src/core/gnss_motion.py",
+      "sha256": "64d67cb2ed438104c236644530db0a2f9bf1107a169903d579f741b1883093b9",
+      "bytes": 10363
+    },
+    {
+      "path": "src/core/gnss_options.py",
+      "sha256": "16ca8a1804dfbba5d9b67a6136c456f3525128ce58b5c0e639ed517c72f6cb1c",
+      "bytes": 3828
+    },
+    {
+      "path": "src/core/imu_source.py",
+      "sha256": "fc21536c8946e3517969a28cf4364f1f5a042aa99e1aa29e9de295ba91f38404",
+      "bytes": 1723
+    },
+    {
+      "path": "src/core/lidar_camera_overlay.py",
+      "sha256": "b569906dd83d161489b9eb7cab37b725312e7375e90fc3e7c2842cbaaf619867",
+      "bytes": 11481
+    },
+    {
+      "path": "src/core/lidar_camera_projection.py",
+      "sha256": "45122613e382af89eaa82b82a35757767c898bb244330de10f6239d5394e565e",
+      "bytes": 5954
+    },
+    {
+      "path": "src/core/lidar_context.py",
+      "sha256": "3f6de7e2c05aeed417edcf6d4e92453e320237c64f11d50d9dda45fe779f309f",
+      "bytes": 11074
+    },
+    {
+      "path": "src/core/lidar_observations.py",
+      "sha256": "fc1451b85bd9afcd6ab08278bac70d8a1a04854743a9728fbd2f1068aa634fed",
+      "bytes": 5529
+    },
+    {
+      "path": "src/core/map_html.py",
+      "sha256": "56bb70b974f841b3a7e0f2368d0de44b7feb36ff026296a760dee51d10fbb996",
+      "bytes": 4583
+    },
+    {
+      "path": "src/core/metadata_cache.py",
+      "sha256": "b6fad77bb97aff61f607c865c458594e2c0f24f2bcd2fa019afe973d34792618",
+      "bytes": 5715
+    },
+    {
+      "path": "src/core/metadata_diagnostics.py",
+      "sha256": "b6782d7bbe91adad5f37305a65e5af631ed66f0c8d20053c351b40ed35f04ebe",
+      "bytes": 2118
+    },
+    {
+      "path": "src/core/observability.py",
+      "sha256": "23a667161da396cce2eb45654186dac959450c8456eb6a8812eb32ea7d549d4d",
+      "bytes": 10315
+    },
+    {
+      "path": "src/core/overpass_client.py",
+      "sha256": "4c1c6bbd4e88c3a14d1013b80dde68381e72f84f318d04ce518ab8914756c6fb",
+      "bytes": 5266
+    },
+    {
+      "path": "src/core/pipeline.py",
+      "sha256": "577a339732edd552cb199c9517724435f6ea70d5019a3b207d292eb1c40a3f86",
+      "bytes": 11509
+    },
+    {
+      "path": "src/core/pipeline_result.py",
+      "sha256": "e1810ed2b2378c0092f59fb048e5e781d6c795361b5a9c2b32d975fa513c49ed",
+      "bytes": 8724
+    },
+    {
+      "path": "src/core/pointcloud_batches.py",
+      "sha256": "abc27ccc1ea51ab36c89e25b99074b3abdbe663cf1c2dac1cd6e9884d4904579",
+      "bytes": 8828
+    },
+    {
+      "path": "src/core/prefetch.py",
+      "sha256": "322cf2bb12540a909a27405a4a4050f22edf0b1f6a590c48879d9e8f4c904b2f",
+      "bytes": 3633
+    },
+    {
+      "path": "src/core/profile_client.py",
+      "sha256": "d38f816333cfc517aace86d1a64cd71eeb9da6c8a6d3fa13983e535a79320dd7",
+      "bytes": 8805
+    },
+    {
+      "path": "src/core/recording_evidence.py",
+      "sha256": "5f40a92b13e643b2e91ddb35acbbb98a684c4abc8d67c128832a7dbc18751aae",
+      "bytes": 4210
+    },
+    {
+      "path": "src/core/recording_profiles.py",
+      "sha256": "d827c671214e3cf048f53daa9f40be2021dfffed9c9bedc7d05bd3364dd54d00",
+      "bytes": 5110
+    },
+    {
+      "path": "src/core/recording_time.py",
+      "sha256": "c4c1acb2f6a686605877b9ea61fcbfe3e93af1ad045032c7761aac0da321725f",
+      "bytes": 1475
+    },
+    {
+      "path": "src/core/rosbag_backend_client.py",
+      "sha256": "56b6d6d31cf7e6d79dba0e8af479a34177cac66628dea13be7a5b9f7fbef9c46",
+      "bytes": 66439
+    },
+    {
+      "path": "src/core/run_aquisition.py",
+      "sha256": "6a926ede80a02f342f7a29529f8d619559e0b3c7257090f5342115dd38bb0020",
+      "bytes": 4819
+    },
+    {
+      "path": "src/core/run_jobs.py",
+      "sha256": "dc7d533eb8a17b109eda63f540fdba095d595c4fce9dbbe94800a27831f6c8d6",
+      "bytes": 8318
+    },
+    {
+      "path": "src/core/run_plots.py",
+      "sha256": "511270cbf2971eb0253c161f2322e6bd50c2a9faba5121e242f609a5a7b54dd1",
+      "bytes": 4077
+    },
+    {
+      "path": "src/core/sensor_controls.py",
+      "sha256": "0479df0f4e04e8a25ee1659535face9b2a9239ca220c06d19c3ab1891036a4eb",
+      "bytes": 1795
+    },
+    {
+      "path": "src/core/survey_consistency.py",
+      "sha256": "998f72d2a4efc89fc11d1c56861d6a8f9c181a7465d054d607cf6565b9017716",
+      "bytes": 8927
+    },
+    {
+      "path": "src/core/survey_inputs.py",
+      "sha256": "575d33871525e5ae318b20d062bc46dcd099502800418feabd7657ed0e186eed",
+      "bytes": 8027
+    },
+    {
+      "path": "src/core/survey_metrics.py",
+      "sha256": "6d02d696385c21764af17df0ab0e798cba1d41ae56744aeb45f1c5b122aaa00e",
+      "bytes": 5008
+    },
+    {
+      "path": "src/core/survey_studio.py",
+      "sha256": "f2707e4325f04c9c99be24d856d18c842b4427ce1b05d2103514bbf2dd40c465",
+      "bytes": 5747
+    },
+    {
+      "path": "src/core/version.py",
+      "sha256": "e22dbe8b6d12abfa59ddfc0223b7496a1c166bbb806fa21dfdb651b6c731c25b",
+      "bytes": 377
+    },
+    {
+      "path": "src/core/web_analysis.py",
+      "sha256": "a1c461b66ea0db5ddd982e1d624b7814e64ebf276de62d21392a56325ab39bf5",
+      "bytes": 21152
+    },
+    {
+      "path": "src/core/web_progress.py",
+      "sha256": "2e897a051d545dcbba4d56f6dc19c91783acee8e5eb97dcd1c3a22487a9f3265",
+      "bytes": 1712
+    },
+    {
+      "path": "src/core/workflow_contract.py",
+      "sha256": "8865d9ba235b1babdd9133f230a4767f6a5618840f087b1beeec9662d05933fe",
+      "bytes": 3703
+    },
+    {
+      "path": "src/exports/excel_template.py",
+      "sha256": "2b2b4908b6fbc9de2fc9d3321b03592b9de47902804c9117f9e7bc73abb4afa2",
+      "bytes": 2053
+    },
+    {
+      "path": "src/exports/laz_export.py",
+      "sha256": "34e91e419e8a3c7c01211dda970ac6251c84a147fb7d3c069863e4893cdbdd15",
+      "bytes": 2598
+    },
+    {
+      "path": "src/exports/survey_plots.py",
+      "sha256": "ca4614e643eb2117949e42129fc3df0a16fdf48282e90c02543bcad62bb43417",
+      "bytes": 6534
+    },
+    {
+      "path": "src/exports/write_results.py",
+      "sha256": "a06baf748012b065530f6b04a3ef255637509ce5ebb59021b8ee5b31b72ba5e8",
+      "bytes": 21132
+    },
+    {
+      "path": "src/plots/__init__.py",
+      "sha256": "8d8f22bbfd811c00ab273fd02b08381c78c21a3dd0e1280e167f9ff03fe3dcdc",
+      "bytes": 2964
+    },
+    {
+      "path": "src/plots/camera_panels.py",
+      "sha256": "3354deb1b49c5175fc2c92bb6f68d583c14b4fbd39e855e49c6f1a7d472c2c68",
+      "bytes": 7591
+    },
+    {
+      "path": "src/plots/gnss_study.py",
+      "sha256": "7628f3dd97a9bea9c22ea6b968560735cc3e890b5248d1ecbeb91489de67c514",
+      "bytes": 7730
+    },
+    {
+      "path": "src/plots/image_plots.py",
+      "sha256": "8482239f5f6b5d191515f772b69b5a2dff7614225872e71616047a34b55a874c",
+      "bytes": 3483
+    },
+    {
+      "path": "src/plots/lidar_plots.py",
+      "sha256": "d90d517c5757554bf401c556ae341bd3147f638673672a67fa7d7a02110fe068",
+      "bytes": 7029
+    },
+    {
+      "path": "src/plots/lidar_viewer.py",
+      "sha256": "9baad92c65c95ca612243d4a62f7dc41e57976b10b0c38bbb104a09b65ce2ae3",
+      "bytes": 8502
+    },
+    {
+      "path": "src/plots/map_plots.py",
+      "sha256": "3dc824582670a20446580a90b250b9d4695cee1c55bc12cdd05cf99ffcb4e1dc",
+      "bytes": 17410
+    },
+    {
+      "path": "src/plots/mixed_plots.py",
+      "sha256": "f8cb32913aec09b4fb37db247c1ca37cd2c641ae86a2a57b1bd8b3db3be64a36",
+      "bytes": 3451
+    },
+    {
+      "path": "src/plots/over_time_plots.py",
+      "sha256": "dd6f332d73927138401f8ad9e78574507258ed946400eff220af066af741a86d",
+      "bytes": 9337
+    },
+    {
+      "path": "src/plots/route_traces.py",
+      "sha256": "36750a1cf44d5c092c324ebc2c665866254e6c861c9061d2449e9eec428b2d0f",
+      "bytes": 1922
+    },
+    {
+      "path": "src/user_interface/config_ui_tk.py",
+      "sha256": "41a681e48f8bf16e10e398a08abcca4764fc3f90a9ebbd4e3fe6203c4be9e655",
+      "bytes": 57889
+    },
+    {
+      "path": "src/user_interface/time_fields.py",
+      "sha256": "d091cad64037086c39b388465556e02e099a6aadad724dc2f1855ed846d18e2d",
+      "bytes": 3175
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/utils/topic_utils.py",
+      "sha256": "068ce9a65a5ffd60c9d577f45e2aca4eb0aeefea1e421c99751e88f71e037814",
+      "bytes": 1749
+    },
+    {
+      "path": "tests/camera_page_fixtures.py",
+      "sha256": "e98e667844f0a9038897d92695d353cf1bf6d43975535a0cdde90a5e43cf21ad",
+      "bytes": 3448
+    },
+    {
+      "path": "tests/lidar_fixtures.py",
+      "sha256": "cd1710d4d5a5c57c4c7b0ac9196d33966093ed6a74fd7b8a3b4ef00b3febbf70",
+      "bytes": 1730
+    },
+    {
+      "path": "tests/test_api_formats_contract.py",
+      "sha256": "697e326885f0d41a1ee0f915826e95801bab743b35e5ca91a54570fc77c247c5",
+      "bytes": 6705
+    },
+    {
+      "path": "tests/test_boris_access_benchmark.py",
+      "sha256": "6515a138464e2a4439d5fc6f142cab1a6258668ffb06a017d71bb6a8aaeb2fcc",
+      "bytes": 4866
+    },
+    {
+      "path": "tests/test_boris_profile.py",
+      "sha256": "5f52427340bd7e8ac6572b8c073de28a2cfb654fc55b6c997fad9d3a1aa784d7",
+      "bytes": 7260
+    },
+    {
+      "path": "tests/test_boris_retrieval.py",
+      "sha256": "5293257e508483fe242230286e7bd5b87d08936d92916cd47d2754cadb8956f1",
+      "bytes": 4288
+    },
+    {
+      "path": "tests/test_boris_survey.py",
+      "sha256": "77959267f419b98bf7bc404c024e37f8e46475d64454dcd9e775f3c9d4bb8a45",
+      "bytes": 5313
+    },
+    {
+      "path": "tests/test_camera.py",
+      "sha256": "035d0f2cc5c2e20ae9bfc19dc0f0fdea23a97a1476924d3b3281370bf3bf3b68",
+      "bytes": 12354
+    },
+    {
+      "path": "tests/test_camera_pages.py",
+      "sha256": "59d5155530f5fb494044690070a06d94210aebdd0803051dcc9ff82650ab64d1",
+      "bytes": 10415
+    },
+    {
+      "path": "tests/test_camera_windows.py",
+      "sha256": "ebb6d9b3906ec005a216ae006db333a4c6f49790583f7744c40e651f881f9335",
+      "bytes": 9105
+    },
+    {
+      "path": "tests/test_download_robustness.py",
+      "sha256": "15fe3216b0295e218eb66a5c889cd7e0c16835072d84bf2a590f60977fbcc954",
+      "bytes": 6548
+    },
+    {
+      "path": "tests/test_excel_exports.py",
+      "sha256": "862931608fe52aa130bdd0a9ae0dd75ca80005222853324cb61616ab019bf2f8",
+      "bytes": 17333
+    },
+    {
+      "path": "tests/test_gnss_motion.py",
+      "sha256": "924270da4025e3f8ba53d1880cdcd6b00eda4673cb668706ec07977d5735bb15",
+      "bytes": 6935
+    },
+    {
+      "path": "tests/test_gnss_options.py",
+      "sha256": "ef2b5b9afeef3674184473d92cf6563eb7dfca4fddfa84438d6e9e7a1104dd6e",
+      "bytes": 3752
+    },
+    {
+      "path": "tests/test_gnss_recording_time.py",
+      "sha256": "349943c855bfbb53c808be0922bac7b3221aa5fc0bcfd4eaca604332e7e13378",
+      "bytes": 4467
+    },
+    {
+      "path": "tests/test_lidar_client.py",
+      "sha256": "4b40413e0959354b041f1b1a2b2769023a5d0dd95ce412391e38afa2883e26e8",
+      "bytes": 18019
+    },
+    {
+      "path": "tests/test_lidar_context.py",
+      "sha256": "bb670f5a5f9040dab3302039d12023aeead26817b113e783b3d4a442d9519be9",
+      "bytes": 7923
+    },
+    {
+      "path": "tests/test_lidar_observations.py",
+      "sha256": "2a68ee263f12706bb4adb9bccba66c3cd250e087cfa6c9b132a75934b4b46272",
+      "bytes": 3479
+    },
+    {
+      "path": "tests/test_merged_data_store.py",
+      "sha256": "31ca91aa2f66450328db24c4bea5f287511493815e6a83b283624cc41962e8aa",
+      "bytes": 6235
+    },
+    {
+      "path": "tests/test_metadata_cache.py",
+      "sha256": "cd3892b7049077a5eab3ebbc24db3c0f09bf4c3c1253994c7ad7f77e0db1c5bd",
+      "bytes": 6897
+    },
+    {
+      "path": "tests/test_metadata_diagnostics.py",
+      "sha256": "240651f487ab0ac1e59e43a46f28bf14763098be84a26a5a24bec3e19d624e87",
+      "bytes": 2629
+    },
+    {
+      "path": "tests/test_module_version.py",
+      "sha256": "0db090cd51bf6c33f211a23cd3e8d3633a55dc11c7deb94b8ead57ecf03b4503",
+      "bytes": 1343
+    },
+    {
+      "path": "tests/test_observability.py",
+      "sha256": "c132f86a80266ceb13b33e9c361deb69e60a07ea9e074a23bd864649ac4013a1",
+      "bytes": 9424
+    },
+    {
+      "path": "tests/test_paper_methods.py",
+      "sha256": "548e358b969bc6e35facdfed648aa813e1f8c487c4c6d761ec78eef13987d663",
+      "bytes": 3613
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "sha256": "05b51d08dc4aeb0e8f4e653b00c2ec8bdb502f6510fa7bf3683e388d7ec9ab00",
+      "bytes": 27567
+    },
+    {
+      "path": "tests/test_pointcloud_batches.py",
+      "sha256": "683e3e73424bb1395ef14fe1b21445f506a20c683028e57fb73428e5449afc49",
+      "bytes": 4123
+    },
+    {
+      "path": "tests/test_public_camera_detection.py",
+      "sha256": "a2b20079e2f4c6691d0d02daa1305268e89c92105004f3403198b2aa0d0a3686",
+      "bytes": 8346
+    },
+    {
+      "path": "tests/test_recording_evidence.py",
+      "sha256": "bfb9bccc8ef28c817e8a8c12808d928b638c548eeb788592c8d8d21f5db56d46",
+      "bytes": 3438
+    },
+    {
+      "path": "tests/test_rosbag_backend_client.py",
+      "sha256": "6e8590c5729dc5aa762d85324801f13f15b4677503e53ca79b832950b022dd7f",
+      "bytes": 31623
+    },
+    {
+      "path": "tests/test_sensor_controls.py",
+      "sha256": "90163be4a9536e593edefb31a5ed3b6caf0e3f9395d36e4a68c0f6574a10da9b",
+      "bytes": 2403
+    },
+    {
+      "path": "tests/test_source_rate.py",
+      "sha256": "d83f766852d869a9df58405e6e804beb33cc3aac097deff96c1906abce362bcb",
+      "bytes": 5109
+    },
+    {
+      "path": "tests/test_survey_consistency.py",
+      "sha256": "ac9c03e3e9e1ff955be0a98845c00a0910cb01c052ada8198904af0c69e46e46",
+      "bytes": 5421
+    },
+    {
+      "path": "tests/test_time_fields.py",
+      "sha256": "0abe265de4fdad26dd9bd84699be1531c02cd9f78a81341ded353018ef617eae",
+      "bytes": 2891
+    },
+    {
+      "path": "tests/test_timestamp_ns.py",
+      "sha256": "20afdef389718be61bea40e3385305ce661fb9b4ef6f2f9492c593b2b2cfffd2",
+      "bytes": 2043
+    },
+    {
+      "path": "tools/build_docs.py",
+      "sha256": "674dae684c3b94921d55565eee0548cce4f7acb8fd5c434f8231e31d1efc2f02",
+      "bytes": 1867
+    },
+    {
+      "path": "tools/capture_environment.py",
+      "sha256": "8bcd55c5f29945c13d767157031442cb030b583db641ba69892cecf29c7a6a3a",
+      "bytes": 17206
+    },
+    {
+      "path": "tools/docs_hooks.py",
+      "sha256": "a7682f2b29b4898d7c96a8c001236ce0d9914130bf3200d6ead1ff09877fd3bf",
+      "bytes": 5511
+    },
+    {
+      "path": "tools/validate_docs_site.py",
+      "sha256": "19f2c6ed684622d667f9effdc8edc64c9875239c86fd495b38a2c98c1d86260d",
+      "bytes": 1875
+    },
+    {
+      "path": "tools/wiki_translations.py",
+      "sha256": "a4f9ae42b3d6640d67fec33f7aa889df2c6c89beaff791e60e5bd435d6eb12ce",
+      "bytes": 2560
+    }
+  ],
+  "transformations": [
+    {
+      "path": "CITATION.md",
+      "source": "CITATION.md",
+      "source_sha256": "4d99f684c7e90554bb2c452a961b44a5f44b8d3850ece8d5864f982978dc7032",
+      "action": "copy"
+    },
+    {
+      "path": "LICENSE",
+      "source": "LICENSE",
+      "source_sha256": "c96ce56dd17dcecf79af7b2b1b04de3dae2cb5535caf1dbe456265af6f200544",
+      "action": "copy"
+    },
+    {
+      "path": "VERSION",
+      "source": "VERSION",
+      "source_sha256": "c58a749f70f5e1ba5394ebcdbfcfa02fa938c4a173d8e41e6c476a7c8b2acddd",
+      "action": "copy"
+    },
+    {
+      "path": "compatibility.json",
+      "source": "compatibility.json",
+      "source_sha256": "160023b4ac26bde3221af21906264a0a452aef7057c3b34464e88dd35f54a44f",
+      "action": "copy"
+    },
+    {
+      "path": "config/preconditions/preconditions.yaml",
+      "source": "config/preconditions/preconditions.yaml",
+      "source_sha256": "55a2797489e6bd293acbe0a9c9eec542508733f6cc2dc7a45f43a11bf1e4c0e3",
+      "action": "copy"
+    },
+    {
+      "path": "config/profiles/a_swarm_model.yaml",
+      "source": "config/profiles/a_swarm_model.yaml",
+      "source_sha256": "0081f8152a649c777420ce76974b315c22921683e146b7fc3d505b0c0d0fe3b3",
+      "action": "copy"
+    },
+    {
+      "path": "config/profiles/base.yaml",
+      "source": "config/profiles/base.yaml",
+      "source_sha256": "5c78323d7899bc614747757bec1e2df4dd2332fcba7dd5f4c78432dbb4c5f443",
+      "action": "copy"
+    },
+    {
+      "path": "config/profiles/boris_kluge.yaml",
+      "source": "config/profiles/boris_kluge.yaml",
+      "source_sha256": "5c1d512160545b0daf6f1ef3a893e9e9bd1725babc1e65a1488e5993fafbe379",
+      "action": "copy"
+    },
+    {
+      "path": "docs/README.en.md",
+      "source": "docs/README.en.md",
+      "source_sha256": "1107cd0c2dd8da195f83d2f0e40769fc9952c9cb579e20fea56746950c9ffbc9",
+      "action": "copy"
+    },
+    {
+      "path": "docs/README.md",
+      "source": "docs/README.md",
+      "source_sha256": "783521e312d06e4ac929ce7b575421d0b473bf0b6d1dfd39aaff44594e762a98",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/camera-playback-flow.svg",
+      "source": "docs/assets/illustrations/camera-playback-flow.svg",
+      "source_sha256": "05b20ff8449ac0cad08f844b52cff9acb2a3d3325debd097f0bdf01bfa8afedc",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/configuration-contexts.svg",
+      "source": "docs/assets/illustrations/configuration-contexts.svg",
+      "source_sha256": "ca034706bac8e270faec1a12bab78829ee9735bc64c3a5906ab15d69fb34bf5c",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/exact-message-references.svg",
+      "source": "docs/assets/illustrations/exact-message-references.svg",
+      "source_sha256": "f50acbb6b3b907784c6ff79297008268268326ae06e1fb1ada79695ec56a8d96",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/excel-update-paths.svg",
+      "source": "docs/assets/illustrations/excel-update-paths.svg",
+      "source_sha256": "09a6b0fc1e1fe0e04af26beeedc5bf0d3bfc5eb99372b7b58a16986a825acd9c",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/gnss-route-flow.svg",
+      "source": "docs/assets/illustrations/gnss-route-flow.svg",
+      "source_sha256": "f130acf77f0bf4e799f6d088dd061db77cbabb2e77c9350f6b45eee08ff93619",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/http-client-lifecycle.svg",
+      "source": "docs/assets/illustrations/http-client-lifecycle.svg",
+      "source_sha256": "a9785acf3e1e346a5baf2c8022d41c4af37703b4635bf5981a2077bb7787642b",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/lidar-geometry-flow.svg",
+      "source": "docs/assets/illustrations/lidar-geometry-flow.svg",
+      "source_sha256": "1eb46d1333d8145630162cd968c400574f5ee98a2c6dc874b1efefb737a6aca7",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/output-destinations.svg",
+      "source": "docs/assets/illustrations/output-destinations.svg",
+      "source_sha256": "50e65f8096fb833ebfb786f11bb8e3d26cc020d2217cddebe3d5a98c7ee0d525",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/pipeline-results.svg",
+      "source": "docs/assets/illustrations/pipeline-results.svg",
+      "source_sha256": "04141570cac0247058ab3fa91411151760c5cbfa806716a45eab9287ca60dfdc",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/illustrations/quickstart-flow.svg",
+      "source": "docs/assets/illustrations/quickstart-flow.svg",
+      "source_sha256": "267cd9226766a057747178bf0ae480bb3c41e2f1d66be271ad39803bc2c64ba6",
+      "action": "copy"
+    },
+    {
+      "path": "docs/assets/wiki-tables.css",
+      "source": "docs/assets/wiki-tables.css",
+      "source_sha256": "05db698c1850f5879ec2c2835f402b26a308115abb820836c5eb68c0a0982cd4",
+      "action": "copy"
+    },
+    {
+      "path": "docs/development/getting-started.en.md",
+      "source": "docs/development/getting-started.en.md",
+      "source_sha256": "b18f80f5157c016c7e2228ff856df9eead3e98758d45492c0db92a911c2b79b1",
+      "action": "copy"
+    },
+    {
+      "path": "docs/development/getting-started.md",
+      "source": "docs/development/getting-started.md",
+      "source_sha256": "89f5fb02ac077b54d1ff307217b9b1a30f3dee8de92e74a2d6355d34ccabdc06",
+      "action": "copy"
+    },
+    {
+      "path": "docs/development/versioning.en.md",
+      "source": "docs/development/versioning.en.md",
+      "source_sha256": "c79a38e141c7066b55d0f6a46451a76a60622e357c3ec2d686cd136b9283abff",
+      "action": "copy"
+    },
+    {
+      "path": "docs/development/versioning.md",
+      "source": "docs/development/versioning.md",
+      "source_sha256": "3d1ef4f46e456e811861960a896343deb38f3f21803d27efe4d8063e1fa4f8d7",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "source": "docs/operations/api-compatibility.en.md",
+      "source_sha256": "cdf8658f7743ea2d3c14ceb8d79a8a221361288fd9dcac0a414aa08a27721fb2",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/api-compatibility.md",
+      "source": "docs/operations/api-compatibility.md",
+      "source_sha256": "9887126d07c00288b7c58a2204768281131483750760d6404bdef1bdd4e813cd",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/api-formats.en.md",
+      "source": "docs/operations/api-formats.en.md",
+      "source_sha256": "48b35925b475915e7d890f6cdfaf8aa5f0f8f47785ce3d1dda5a71905bfbf61f",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/api-formats.md",
+      "source": "docs/operations/api-formats.md",
+      "source_sha256": "c8cc03bf6dfbc62f2a71cb5dcff4c82f3a737fe10f4b716812b0c4c072d8c00c",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/diagnostics.en.md",
+      "source": "docs/operations/diagnostics.en.md",
+      "source_sha256": "edbadca93e4de5bcd384fc77094cead8a1093cb32672e2a1db402939d82b943d",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/diagnostics.md",
+      "source": "docs/operations/diagnostics.md",
+      "source_sha256": "db1cfbf2c8f6288acabbeff1fe39a53ceca36a248441c7eee3cea33e72628101",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/documentation-site.en.md",
+      "source": "docs/operations/documentation-site.en.md",
+      "source_sha256": "b0bcca6477eb6d1abd58d7d9031d3fb4a0bf71f41a15126cda81802efefcf7a7",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/documentation-site.md",
+      "source": "docs/operations/documentation-site.md",
+      "source_sha256": "208640c1b04c7e1d8d23cd7972f20c456cbdfd344e420dbca076620ba05fffe4",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "source": "docs/operations/http-client.en.md",
+      "source_sha256": "79b6e5369f11395f278ea62f6908aab78106b032c486f5d269935b345c256002",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/http-client.md",
+      "source": "docs/operations/http-client.md",
+      "source_sha256": "cf7ae5560ef8412b90eeeeca709b9d512598cd735309b3030da1b819d8e04c85",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/pipeline.en.md",
+      "source": "docs/operations/pipeline.en.md",
+      "source_sha256": "788bdc9caf0cca92afdbeef0914bc4c31a760748cd9970e4b46c021874ba9772",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/pipeline.md",
+      "source": "docs/operations/pipeline.md",
+      "source_sha256": "b881f5d67fd76abf33fe8f37eeb12731909b875e3fa591538af3d8c4394c0ba6",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/repository-validation.en.md",
+      "source": "docs/operations/repository-validation.en.md",
+      "source_sha256": "488bd36a3d0467286753162b0c3551169c9ef56197a1a7acb159a51a32a2a1f7",
+      "action": "copy"
+    },
+    {
+      "path": "docs/operations/repository-validation.md",
+      "source": "docs/operations/repository-validation.md",
+      "source_sha256": "f98320d7a4f5cb8b0e773cffbb87c2d78e3f68cb581010e6a054d58758f69a90",
+      "action": "copy"
+    },
+    {
+      "path": "docs/reference/python-api.en.md",
+      "source": "docs/reference/python-api.en.md",
+      "source_sha256": "883949db71de352cc3c82b9a77783856dba4872a436550baa11ded2e66bb99b3",
+      "action": "copy"
+    },
+    {
+      "path": "docs/reference/python-api.md",
+      "source": "docs/reference/python-api.md",
+      "source_sha256": "e37f42d794824086ee3cc4c0993709d8f43569ad9e0ab0ccfde069a693755705",
+      "action": "copy"
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "source": "docs/research/reproducibility.en.md",
+      "source_sha256": "0c89614b1c7369e25bfe1e545b9c38d3ee4910ca33aa905633d7d902031ba372",
+      "action": "copy"
+    },
+    {
+      "path": "docs/research/reproducibility.md",
+      "source": "docs/research/reproducibility.md",
+      "source_sha256": "dd27560e20b76296b0fba91ea51970ef5e14bb592dbde01039261d612e493e97",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.en.md",
+      "source": "docs/usage/camera-lidar-overlay.en.md",
+      "source_sha256": "2e578ae223780587bbeab838375193fb056f156dd4fd39cbef73c4cf296bd7e5",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.md",
+      "source": "docs/usage/camera-lidar-overlay.md",
+      "source_sha256": "ff3f8c48483185a800ac8069b84841ad5a8364ae8508bef75778c4bb4bdd679d",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "source": "docs/usage/camera.en.md",
+      "source_sha256": "214b8cd387f7dd84489b95f63cd1cf3f815ef3df6dbacabf661fb2e33b709271",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "source": "docs/usage/camera.md",
+      "source_sha256": "bc98eeae9c04d416c78b244db54d650fe99b26f46cdffd592897391eee595a68",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/configuration.en.md",
+      "source": "docs/usage/configuration.en.md",
+      "source_sha256": "1f950d77d60d2d7a8a0f78ca884174b8e3c6ced7ede6c74f9840c2784c228e85",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/configuration.md",
+      "source": "docs/usage/configuration.md",
+      "source_sha256": "68d9eb0818dd24afa2aeba390c8022d81d565f1085d110dd4b9aed9eeff74278",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/excel.en.md",
+      "source": "docs/usage/excel.en.md",
+      "source_sha256": "0be58c0a6a2742b83b624691eb4fb19754b5ee2664aae444a876929cfbb1a4d3",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/excel.md",
+      "source": "docs/usage/excel.md",
+      "source_sha256": "103198c479c3a2531e3ecded36d48e76ae9cfaba0ccdd77112dc9166f38cd6b8",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/glossary.en.md",
+      "source": "docs/usage/glossary.en.md",
+      "source_sha256": "98c7def7e2f65ef7bc175ca2a4f2b3e7b1791c65a3833d846d2731ed5a3f5c57",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/glossary.md",
+      "source": "docs/usage/glossary.md",
+      "source_sha256": "50f60d80b289d4aeee02dbb9c345688c2c011183141d029a02fe70657a001a67",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/gps-route.en.md",
+      "source": "docs/usage/gps-route.en.md",
+      "source_sha256": "4eb85f40c12ab9ad4b278560b988e0c310d5eeee4ae1e958ffc6eb746b8c8118",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/gps-route.md",
+      "source": "docs/usage/gps-route.md",
+      "source_sha256": "5657611f6f8663fd6e4c25fca2d2f4ad12cc175abb3972332ddad2ff09a8de07",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "source": "docs/usage/lidar.en.md",
+      "source_sha256": "2beecd338128a6cb7cb2abf53871bc97a6c29c439073416ee7e3a495313ce36a",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/lidar.md",
+      "source": "docs/usage/lidar.md",
+      "source_sha256": "653325869ef34d0cb3b0455f2792a97fcd5bfc467c406cdb1e3d7c509567f41b",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/outputs.en.md",
+      "source": "docs/usage/outputs.en.md",
+      "source_sha256": "1e3af653ade039043379c009dd9d946f33239ec64d5775ed73cde0cf62cec7af",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/outputs.md",
+      "source": "docs/usage/outputs.md",
+      "source_sha256": "b5c5bf0421d3bf69ef1f40194b91583f3881af922e9c85cd77df9883f79b70e2",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "source": "docs/usage/quickstart.en.md",
+      "source_sha256": "c3c1d167fd413711570bb90c4c40a579f1ca7b607b9a11de16c3b17acc8eaacf",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/quickstart.md",
+      "source": "docs/usage/quickstart.md",
+      "source_sha256": "1cd04caeceb14f79d622745356e754031b012c76b84cfc37f48c30b11b1b8b64",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "source": "docs/usage/source-rate.en.md",
+      "source_sha256": "83d98c7b511285533ce1dabef01b71cef2c990f99bbb3b286600ddf86cb68513",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/source-rate.md",
+      "source": "docs/usage/source-rate.md",
+      "source_sha256": "ad4bd13595956fe1a6b081e0a44cf59c2a3c99e3e8e0891de4d4527333b96c82",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/troubleshooting.en.md",
+      "source": "docs/usage/troubleshooting.en.md",
+      "source_sha256": "20be0001afdc66038278dfbc65ecf058166ae665743465033ad2b8cdc403c09a",
+      "action": "copy"
+    },
+    {
+      "path": "docs/usage/troubleshooting.md",
+      "source": "docs/usage/troubleshooting.md",
+      "source_sha256": "5f490f18e9a735c5dc4b7349b45b21977d33ffa3d2cd34cd37c34dbf4eb7bc4f",
+      "action": "copy"
+    },
+    {
+      "path": "mkdocs.yml",
+      "source": "mkdocs.yml",
+      "source_sha256": "ea131514cfcb174cb1043c726fb32b5cef2631423fec1d9ea94eefbc480dc358",
+      "action": "copy"
+    },
+    {
+      "path": "requirements-docs.txt",
+      "source": "requirements-docs.txt",
+      "source_sha256": "efd8bd7580291d614cbcd153de41f5380e316980326279ea317421fed63e4dc2",
+      "action": "copy"
+    },
+    {
+      "path": "requirements-headless.txt",
+      "source": "requirements-headless.txt",
+      "source_sha256": "cd3a03f64d6b56e24f47e67167b5e36884bd8c2cd8d03b0402ed5159ce2e7371",
+      "action": "copy"
+    },
+    {
+      "path": "requirements-test.txt",
+      "source": "requirements-test.txt",
+      "source_sha256": "8f5e19ec5139289929e85c9339791120d2d14e11712a2127c9b77ffd353d594b",
+      "action": "copy"
+    },
+    {
+      "path": "requirements.txt",
+      "source": "requirements.txt",
+      "source_sha256": "0139e36af9a8d1f31f9a7afdcb7415eb1af4c9af7b0b8912e2d15dffc4a7a838",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/assemble_survey.py",
+      "source": "scripts/assemble_survey.py",
+      "source_sha256": "4319fc8efbb767394406ce155763f1d8665ea1c6be075b9ebe45a6d39cb204a3",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/benchmark_boris_access.py",
+      "source": "scripts/benchmark_boris_access.py",
+      "source_sha256": "f082e2c8924a47c2cd1f1eb348323721c5e9d6992cc6cd4c7714676144684665",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/boris_survey.py",
+      "source": "scripts/boris_survey.py",
+      "source_sha256": "fc9b982d7572b6b49d2e981b853524a2933e0250d9b645748b413ff3e8f5799b",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/bump_version.py",
+      "source": "scripts/bump_version.py",
+      "source_sha256": "101a99ab1f12552422cf8a02dd517f0d11db05c1a8ab952988300bd070f06b01",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_browser.py",
+      "source": "scripts/check_boris_browser.py",
+      "source_sha256": "ccdafa507b4544930e9e32bf73094b69ec79a0027c402f39a79e2d2310d2f93c",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_integrity.py",
+      "source": "scripts/check_boris_integrity.py",
+      "source_sha256": "28452f8f66bb18686d8695a17a39338196649f7186f0fbc0a325218decb65542",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_pairing.py",
+      "source": "scripts/check_boris_pairing.py",
+      "source_sha256": "902c95261658f5f1fe111810eb6ce465f4f21cb17f76206d91cab286107c6504",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_retrieval.py",
+      "source": "scripts/check_boris_retrieval.py",
+      "source_sha256": "e349ae62e79316f9df7690b633e59bf67ffb1e9633fa5a2b77602f4ad5b47b0a",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_selection.py",
+      "source": "scripts/check_boris_selection.py",
+      "source_sha256": "56ae7610b7376ba0804f3e387f8482b396fa19bd8b54083a40772fa203c89531",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/check_boris_storage.py",
+      "source": "scripts/check_boris_storage.py",
+      "source_sha256": "db6295fef4b7aff794f3782689b6a0314483448b4cc7917c3e9bd151b5219d34",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/compare_survey_gnss.py",
+      "source": "scripts/compare_survey_gnss.py",
+      "source_sha256": "06b7f1692a5e988062e1f7c5884aa189f7b0e691505f5e4b0650427cff1d4aa5",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/create_excel_template.py",
+      "source": "scripts/create_excel_template.py",
+      "source_sha256": "2b5fa4f95bc136d4dbda0880b8d48a7ed16f3e270ea337e89ffc09ab0d63e62f",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/export_lidar_frames.py",
+      "source": "scripts/export_lidar_frames.py",
+      "source_sha256": "46633eefc3f531c46a4516b27445764e7bca42eb1d66ae30d705b481d0632a16",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/fetch_boris_retrieval.py",
+      "source": "scripts/fetch_boris_retrieval.py",
+      "source_sha256": "7db09981cb2e69f7d4d6b040437c09f55d29982caa52d7dda56f0e114c1903a4",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/fetch_survey.py",
+      "source": "scripts/fetch_survey.py",
+      "source_sha256": "0e044f18e5adec247a7c11e4370eb66f2fa89dfcadfadc52782f37d1d96a4a72",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/main.py",
+      "source": "scripts/main.py",
+      "source_sha256": "8200418e9e8be84eb45cb39807c727e2579293e677e12c272af549406e3b6e0a",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/main_local.py",
+      "source": "scripts/main_local.py",
+      "source_sha256": "e43fa5135da1abb32a20b567ce2ca0d04ab0a35582474313cd7320369229e765",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/__init__.py",
+      "source": "scripts/paper/__init__.py",
+      "source_sha256": "aa8675ff7b388cd6727a4a8ea6c3a74daf8accad44ad839d5a6f93c1356275a3",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/camera_samples.py",
+      "source": "scripts/paper/camera_samples.py",
+      "source_sha256": "33f5f7e04f7d270c9a682555730199b2106fc7581f58286b0f4812cb32b3be68",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/inventory.py",
+      "source": "scripts/paper/inventory.py",
+      "source_sha256": "a35c6e7d66151afe5cbd8a823ffafbe0ece6924dca54db5e9c3f9e7deed44e68",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/overlay.py",
+      "source": "scripts/paper/overlay.py",
+      "source_sha256": "3e7df561fc977023eb3fe5e174ba3715446aff19d55c0e78dee929e199b1679c",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/plots.py",
+      "source": "scripts/paper/plots.py",
+      "source_sha256": "d9e6653ccc9d95c4860b5dba447cd955714c207f5f168082ddfbc528265417da",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/repetitions.py",
+      "source": "scripts/paper/repetitions.py",
+      "source_sha256": "98a6a52cd609d7c37eb1d48b07b2fe82cef60349dec0a59aa18734fe0fe51da8",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/storage.py",
+      "source": "scripts/paper/storage.py",
+      "source_sha256": "c7d12261143f4627808748905f90ca49f4bab035a626505df49c2d2e3e99a12e",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/paper/trial.py",
+      "source": "scripts/paper/trial.py",
+      "source_sha256": "423fcd05d99035b7d4844087f42dea672449a10bdce76276876a20cee53f2e08",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/summarize_boris_access.py",
+      "source": "scripts/summarize_boris_access.py",
+      "source_sha256": "b485e16681a670ef554267234b3d2bc6ccb144fc8dcb74fe62fae017f04eb40c",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/survey_workbook.mjs",
+      "source": "scripts/survey_workbook.mjs",
+      "source_sha256": "7bd9fa652c6c0ad85ee80eec4ef7d27526f9f8936268d61b6b950224cf5f62ce",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/verify_survey.py",
+      "source": "scripts/verify_survey.py",
+      "source_sha256": "c8dfaf417ab676224557ed5bd5fef187b32648b7c21e194fda9d0349bc41d1f0",
+      "action": "copy"
+    },
+    {
+      "path": "scripts/web_worker.py",
+      "source": "scripts/web_worker.py",
+      "source_sha256": "2e99a6ebe3642977f6c950d5e0a9cc6427d217e88613394a19b5b6d884da380f",
+      "action": "copy"
+    },
+    {
+      "path": "src/__init__.py",
+      "source": "src/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/api_artifacts.py",
+      "source": "src/core/api_artifacts.py",
+      "source_sha256": "20af5e7c80c3bae4e22680b619dc5d1b2807c3a4e9841070f12f83bca6bf1608",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/api_formats.py",
+      "source": "src/core/api_formats.py",
+      "source_sha256": "88f4804959b86629f8a1f976cf517664e5e3a589e5d2bbec512d12f3b9dcb50e",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/boris_retrieval.py",
+      "source": "src/core/boris_retrieval.py",
+      "source_sha256": "88ead003d13ea5078026aaa47f1a759d703aa8b4ee3183d63bdc9c5be9774117",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/calculations.py",
+      "source": "src/core/calculations.py",
+      "source_sha256": "8cdfa8c7ac018efb6062f44fbecd0086852383911ef46d6d97c637bcb03b3acf",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/calculations_local.py",
+      "source": "src/core/calculations_local.py",
+      "source_sha256": "ccaba7b6d77cfaf980b2a2901cc19dd581e25c64dfbaddd445a70de63b824366",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_annotations.py",
+      "source": "src/core/camera_annotations.py",
+      "source_sha256": "88bd7fb7b15dd91e845c2b85a477434a87958d8538a51cf07f365f494e160311",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_companions.py",
+      "source": "src/core/camera_companions.py",
+      "source_sha256": "8d7c831e1848cf2d43dd6aab9e4c34688835ecbc46d638bf9cdc11c59774e544",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_context.py",
+      "source": "src/core/camera_context.py",
+      "source_sha256": "4882a9687226e00c8adaaf9d576018ef73f254c20bc1b4faacac0c75f008a0d0",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_frames.py",
+      "source": "src/core/camera_frames.py",
+      "source_sha256": "21e6b4f9358157608a78f19f9e6cd17f62281cd97f5027c5d9d3c84b835742e9",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_pages.py",
+      "source": "src/core/camera_pages.py",
+      "source_sha256": "a21e0f30066234e508d796a316091cfd748610c09c7afce4927af6083aef425e",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_stream.py",
+      "source": "src/core/camera_stream.py",
+      "source_sha256": "3bbdc32962a04c5a91048ba7d451bdd7c2c4f1be4faee1d05fc23c2e20eb94f4",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/camera_windows.py",
+      "source": "src/core/camera_windows.py",
+      "source_sha256": "e03c65106715186cdf018186dcd97110190e6c633603cd89dd0431a1934c1b20",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/check_preconditions.py",
+      "source": "src/core/check_preconditions.py",
+      "source_sha256": "696a1e0dc354d25c96ff28d42ccb6cc2fd75aae0b5e409803bf648472a205fdb",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/configuration.py",
+      "source": "src/core/configuration.py",
+      "source_sha256": "39c3cf2e9fb5209918ee16a7ea29648330df840de490a6880eccb41bf09f9fcb",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/data_store.py",
+      "source": "src/core/data_store.py",
+      "source_sha256": "50698e3640039b44b88482e8150466b13038ab85ee0bc4ba8dbb45aaef00c477",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/gnss_motion.py",
+      "source": "src/core/gnss_motion.py",
+      "source_sha256": "64d67cb2ed438104c236644530db0a2f9bf1107a169903d579f741b1883093b9",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/gnss_options.py",
+      "source": "src/core/gnss_options.py",
+      "source_sha256": "16ca8a1804dfbba5d9b67a6136c456f3525128ce58b5c0e639ed517c72f6cb1c",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/imu_source.py",
+      "source": "src/core/imu_source.py",
+      "source_sha256": "fc21536c8946e3517969a28cf4364f1f5a042aa99e1aa29e9de295ba91f38404",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/lidar_camera_overlay.py",
+      "source": "src/core/lidar_camera_overlay.py",
+      "source_sha256": "b569906dd83d161489b9eb7cab37b725312e7375e90fc3e7c2842cbaaf619867",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/lidar_camera_projection.py",
+      "source": "src/core/lidar_camera_projection.py",
+      "source_sha256": "45122613e382af89eaa82b82a35757767c898bb244330de10f6239d5394e565e",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/lidar_context.py",
+      "source": "src/core/lidar_context.py",
+      "source_sha256": "3f6de7e2c05aeed417edcf6d4e92453e320237c64f11d50d9dda45fe779f309f",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/lidar_observations.py",
+      "source": "src/core/lidar_observations.py",
+      "source_sha256": "fc1451b85bd9afcd6ab08278bac70d8a1a04854743a9728fbd2f1068aa634fed",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/map_html.py",
+      "source": "src/core/map_html.py",
+      "source_sha256": "56bb70b974f841b3a7e0f2368d0de44b7feb36ff026296a760dee51d10fbb996",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/metadata_cache.py",
+      "source": "src/core/metadata_cache.py",
+      "source_sha256": "b6fad77bb97aff61f607c865c458594e2c0f24f2bcd2fa019afe973d34792618",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/metadata_diagnostics.py",
+      "source": "src/core/metadata_diagnostics.py",
+      "source_sha256": "b6782d7bbe91adad5f37305a65e5af631ed66f0c8d20053c351b40ed35f04ebe",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/observability.py",
+      "source": "src/core/observability.py",
+      "source_sha256": "23a667161da396cce2eb45654186dac959450c8456eb6a8812eb32ea7d549d4d",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/overpass_client.py",
+      "source": "src/core/overpass_client.py",
+      "source_sha256": "4c1c6bbd4e88c3a14d1013b80dde68381e72f84f318d04ce518ab8914756c6fb",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/pipeline.py",
+      "source": "src/core/pipeline.py",
+      "source_sha256": "577a339732edd552cb199c9517724435f6ea70d5019a3b207d292eb1c40a3f86",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/pipeline_result.py",
+      "source": "src/core/pipeline_result.py",
+      "source_sha256": "e1810ed2b2378c0092f59fb048e5e781d6c795361b5a9c2b32d975fa513c49ed",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/pointcloud_batches.py",
+      "source": "src/core/pointcloud_batches.py",
+      "source_sha256": "abc27ccc1ea51ab36c89e25b99074b3abdbe663cf1c2dac1cd6e9884d4904579",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/prefetch.py",
+      "source": "src/core/prefetch.py",
+      "source_sha256": "322cf2bb12540a909a27405a4a4050f22edf0b1f6a590c48879d9e8f4c904b2f",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/profile_client.py",
+      "source": "src/core/profile_client.py",
+      "source_sha256": "d38f816333cfc517aace86d1a64cd71eeb9da6c8a6d3fa13983e535a79320dd7",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/recording_evidence.py",
+      "source": "src/core/recording_evidence.py",
+      "source_sha256": "5f40a92b13e643b2e91ddb35acbbb98a684c4abc8d67c128832a7dbc18751aae",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/recording_profiles.py",
+      "source": "src/core/recording_profiles.py",
+      "source_sha256": "d827c671214e3cf048f53daa9f40be2021dfffed9c9bedc7d05bd3364dd54d00",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/recording_time.py",
+      "source": "src/core/recording_time.py",
+      "source_sha256": "c4c1acb2f6a686605877b9ea61fcbfe3e93af1ad045032c7761aac0da321725f",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/rosbag_backend_client.py",
+      "source": "src/core/rosbag_backend_client.py",
+      "source_sha256": "56b6d6d31cf7e6d79dba0e8af479a34177cac66628dea13be7a5b9f7fbef9c46",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/run_aquisition.py",
+      "source": "src/core/run_aquisition.py",
+      "source_sha256": "6a926ede80a02f342f7a29529f8d619559e0b3c7257090f5342115dd38bb0020",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/run_jobs.py",
+      "source": "src/core/run_jobs.py",
+      "source_sha256": "dc7d533eb8a17b109eda63f540fdba095d595c4fce9dbbe94800a27831f6c8d6",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/run_plots.py",
+      "source": "src/core/run_plots.py",
+      "source_sha256": "511270cbf2971eb0253c161f2322e6bd50c2a9faba5121e242f609a5a7b54dd1",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/sensor_controls.py",
+      "source": "src/core/sensor_controls.py",
+      "source_sha256": "0479df0f4e04e8a25ee1659535face9b2a9239ca220c06d19c3ab1891036a4eb",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/survey_consistency.py",
+      "source": "src/core/survey_consistency.py",
+      "source_sha256": "998f72d2a4efc89fc11d1c56861d6a8f9c181a7465d054d607cf6565b9017716",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/survey_inputs.py",
+      "source": "src/core/survey_inputs.py",
+      "source_sha256": "575d33871525e5ae318b20d062bc46dcd099502800418feabd7657ed0e186eed",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/survey_metrics.py",
+      "source": "src/core/survey_metrics.py",
+      "source_sha256": "6d02d696385c21764af17df0ab0e798cba1d41ae56744aeb45f1c5b122aaa00e",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/survey_studio.py",
+      "source": "src/core/survey_studio.py",
+      "source_sha256": "f2707e4325f04c9c99be24d856d18c842b4427ce1b05d2103514bbf2dd40c465",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/version.py",
+      "source": "src/core/version.py",
+      "source_sha256": "e22dbe8b6d12abfa59ddfc0223b7496a1c166bbb806fa21dfdb651b6c731c25b",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/web_analysis.py",
+      "source": "src/core/web_analysis.py",
+      "source_sha256": "a1c461b66ea0db5ddd982e1d624b7814e64ebf276de62d21392a56325ab39bf5",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/web_progress.py",
+      "source": "src/core/web_progress.py",
+      "source_sha256": "2e897a051d545dcbba4d56f6dc19c91783acee8e5eb97dcd1c3a22487a9f3265",
+      "action": "copy"
+    },
+    {
+      "path": "src/core/workflow_contract.py",
+      "source": "src/core/workflow_contract.py",
+      "source_sha256": "8865d9ba235b1babdd9133f230a4767f6a5618840f087b1beeec9662d05933fe",
+      "action": "copy"
+    },
+    {
+      "path": "src/exports/excel_template.py",
+      "source": "src/exports/excel_template.py",
+      "source_sha256": "2b2b4908b6fbc9de2fc9d3321b03592b9de47902804c9117f9e7bc73abb4afa2",
+      "action": "copy"
+    },
+    {
+      "path": "src/exports/laz_export.py",
+      "source": "src/exports/laz_export.py",
+      "source_sha256": "34e91e419e8a3c7c01211dda970ac6251c84a147fb7d3c069863e4893cdbdd15",
+      "action": "copy"
+    },
+    {
+      "path": "src/exports/survey_plots.py",
+      "source": "src/exports/survey_plots.py",
+      "source_sha256": "ca4614e643eb2117949e42129fc3df0a16fdf48282e90c02543bcad62bb43417",
+      "action": "copy"
+    },
+    {
+      "path": "src/exports/write_results.py",
+      "source": "src/exports/write_results.py",
+      "source_sha256": "a06baf748012b065530f6b04a3ef255637509ce5ebb59021b8ee5b31b72ba5e8",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/__init__.py",
+      "source": "src/plots/__init__.py",
+      "source_sha256": "8d8f22bbfd811c00ab273fd02b08381c78c21a3dd0e1280e167f9ff03fe3dcdc",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/camera_panels.py",
+      "source": "src/plots/camera_panels.py",
+      "source_sha256": "3354deb1b49c5175fc2c92bb6f68d583c14b4fbd39e855e49c6f1a7d472c2c68",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/gnss_study.py",
+      "source": "src/plots/gnss_study.py",
+      "source_sha256": "7628f3dd97a9bea9c22ea6b968560735cc3e890b5248d1ecbeb91489de67c514",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/image_plots.py",
+      "source": "src/plots/image_plots.py",
+      "source_sha256": "8482239f5f6b5d191515f772b69b5a2dff7614225872e71616047a34b55a874c",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/lidar_plots.py",
+      "source": "src/plots/lidar_plots.py",
+      "source_sha256": "d90d517c5757554bf401c556ae341bd3147f638673672a67fa7d7a02110fe068",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/lidar_viewer.py",
+      "source": "src/plots/lidar_viewer.py",
+      "source_sha256": "9baad92c65c95ca612243d4a62f7dc41e57976b10b0c38bbb104a09b65ce2ae3",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/map_plots.py",
+      "source": "src/plots/map_plots.py",
+      "source_sha256": "3dc824582670a20446580a90b250b9d4695cee1c55bc12cdd05cf99ffcb4e1dc",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/mixed_plots.py",
+      "source": "src/plots/mixed_plots.py",
+      "source_sha256": "f8cb32913aec09b4fb37db247c1ca37cd2c641ae86a2a57b1bd8b3db3be64a36",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/over_time_plots.py",
+      "source": "src/plots/over_time_plots.py",
+      "source_sha256": "dd6f332d73927138401f8ad9e78574507258ed946400eff220af066af741a86d",
+      "action": "copy"
+    },
+    {
+      "path": "src/plots/route_traces.py",
+      "source": "src/plots/route_traces.py",
+      "source_sha256": "36750a1cf44d5c092c324ebc2c665866254e6c861c9061d2449e9eec428b2d0f",
+      "action": "copy"
+    },
+    {
+      "path": "src/user_interface/config_ui_tk.py",
+      "source": "src/user_interface/config_ui_tk.py",
+      "source_sha256": "41a681e48f8bf16e10e398a08abcca4764fc3f90a9ebbd4e3fe6203c4be9e655",
+      "action": "copy"
+    },
+    {
+      "path": "src/user_interface/time_fields.py",
+      "source": "src/user_interface/time_fields.py",
+      "source_sha256": "d091cad64037086c39b388465556e02e099a6aadad724dc2f1855ed846d18e2d",
+      "action": "copy"
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "source": "src/utils/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "copy"
+    },
+    {
+      "path": "src/utils/topic_utils.py",
+      "source": "src/utils/topic_utils.py",
+      "source_sha256": "068ce9a65a5ffd60c9d577f45e2aca4eb0aeefea1e421c99751e88f71e037814",
+      "action": "copy"
+    },
+    {
+      "path": "tests/camera_page_fixtures.py",
+      "source": "tests/camera_page_fixtures.py",
+      "source_sha256": "e98e667844f0a9038897d92695d353cf1bf6d43975535a0cdde90a5e43cf21ad",
+      "action": "copy"
+    },
+    {
+      "path": "tests/lidar_fixtures.py",
+      "source": "tests/lidar_fixtures.py",
+      "source_sha256": "cd1710d4d5a5c57c4c7b0ac9196d33966093ed6a74fd7b8a3b4ef00b3febbf70",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_api_formats_contract.py",
+      "source": "tests/test_api_formats_contract.py",
+      "source_sha256": "697e326885f0d41a1ee0f915826e95801bab743b35e5ca91a54570fc77c247c5",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_boris_access_benchmark.py",
+      "source": "tests/test_boris_access_benchmark.py",
+      "source_sha256": "6515a138464e2a4439d5fc6f142cab1a6258668ffb06a017d71bb6a8aaeb2fcc",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_boris_profile.py",
+      "source": "tests/test_boris_profile.py",
+      "source_sha256": "5f52427340bd7e8ac6572b8c073de28a2cfb654fc55b6c997fad9d3a1aa784d7",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_boris_retrieval.py",
+      "source": "tests/test_boris_retrieval.py",
+      "source_sha256": "5293257e508483fe242230286e7bd5b87d08936d92916cd47d2754cadb8956f1",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_boris_survey.py",
+      "source": "tests/test_boris_survey.py",
+      "source_sha256": "77959267f419b98bf7bc404c024e37f8e46475d64454dcd9e775f3c9d4bb8a45",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_camera.py",
+      "source": "tests/test_camera.py",
+      "source_sha256": "035d0f2cc5c2e20ae9bfc19dc0f0fdea23a97a1476924d3b3281370bf3bf3b68",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_camera_pages.py",
+      "source": "tests/test_camera_pages.py",
+      "source_sha256": "59d5155530f5fb494044690070a06d94210aebdd0803051dcc9ff82650ab64d1",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_camera_windows.py",
+      "source": "tests/test_camera_windows.py",
+      "source_sha256": "ebb6d9b3906ec005a216ae006db333a4c6f49790583f7744c40e651f881f9335",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_download_robustness.py",
+      "source": "tests/test_download_robustness.py",
+      "source_sha256": "15fe3216b0295e218eb66a5c889cd7e0c16835072d84bf2a590f60977fbcc954",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_excel_exports.py",
+      "source": "tests/test_excel_exports.py",
+      "source_sha256": "862931608fe52aa130bdd0a9ae0dd75ca80005222853324cb61616ab019bf2f8",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_gnss_motion.py",
+      "source": "tests/test_gnss_motion.py",
+      "source_sha256": "924270da4025e3f8ba53d1880cdcd6b00eda4673cb668706ec07977d5735bb15",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_gnss_options.py",
+      "source": "tests/test_gnss_options.py",
+      "source_sha256": "ef2b5b9afeef3674184473d92cf6563eb7dfca4fddfa84438d6e9e7a1104dd6e",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_gnss_recording_time.py",
+      "source": "tests/test_gnss_recording_time.py",
+      "source_sha256": "349943c855bfbb53c808be0922bac7b3221aa5fc0bcfd4eaca604332e7e13378",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_lidar_client.py",
+      "source": "tests/test_lidar_client.py",
+      "source_sha256": "4b40413e0959354b041f1b1a2b2769023a5d0dd95ce412391e38afa2883e26e8",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_lidar_context.py",
+      "source": "tests/test_lidar_context.py",
+      "source_sha256": "bb670f5a5f9040dab3302039d12023aeead26817b113e783b3d4a442d9519be9",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_lidar_observations.py",
+      "source": "tests/test_lidar_observations.py",
+      "source_sha256": "2a68ee263f12706bb4adb9bccba66c3cd250e087cfa6c9b132a75934b4b46272",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_merged_data_store.py",
+      "source": "tests/test_merged_data_store.py",
+      "source_sha256": "31ca91aa2f66450328db24c4bea5f287511493815e6a83b283624cc41962e8aa",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_metadata_cache.py",
+      "source": "tests/test_metadata_cache.py",
+      "source_sha256": "cd3892b7049077a5eab3ebbc24db3c0f09bf4c3c1253994c7ad7f77e0db1c5bd",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_metadata_diagnostics.py",
+      "source": "tests/test_metadata_diagnostics.py",
+      "source_sha256": "240651f487ab0ac1e59e43a46f28bf14763098be84a26a5a24bec3e19d624e87",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_module_version.py",
+      "source": "tests/test_module_version.py",
+      "source_sha256": "0db090cd51bf6c33f211a23cd3e8d3633a55dc11c7deb94b8ead57ecf03b4503",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_observability.py",
+      "source": "tests/test_observability.py",
+      "source_sha256": "c132f86a80266ceb13b33e9c361deb69e60a07ea9e074a23bd864649ac4013a1",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_paper_methods.py",
+      "source": "tests/test_paper_methods.py",
+      "source_sha256": "548e358b969bc6e35facdfed648aa813e1f8c487c4c6d761ec78eef13987d663",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "source": "tests/test_pipeline.py",
+      "source_sha256": "05b51d08dc4aeb0e8f4e653b00c2ec8bdb502f6510fa7bf3683e388d7ec9ab00",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_pointcloud_batches.py",
+      "source": "tests/test_pointcloud_batches.py",
+      "source_sha256": "683e3e73424bb1395ef14fe1b21445f506a20c683028e57fb73428e5449afc49",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_public_camera_detection.py",
+      "source": "tests/test_public_camera_detection.py",
+      "source_sha256": "a2b20079e2f4c6691d0d02daa1305268e89c92105004f3403198b2aa0d0a3686",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_recording_evidence.py",
+      "source": "tests/test_recording_evidence.py",
+      "source_sha256": "bfb9bccc8ef28c817e8a8c12808d928b638c548eeb788592c8d8d21f5db56d46",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_rosbag_backend_client.py",
+      "source": "tests/test_rosbag_backend_client.py",
+      "source_sha256": "6e8590c5729dc5aa762d85324801f13f15b4677503e53ca79b832950b022dd7f",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_sensor_controls.py",
+      "source": "tests/test_sensor_controls.py",
+      "source_sha256": "90163be4a9536e593edefb31a5ed3b6caf0e3f9395d36e4a68c0f6574a10da9b",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_source_rate.py",
+      "source": "tests/test_source_rate.py",
+      "source_sha256": "d83f766852d869a9df58405e6e804beb33cc3aac097deff96c1906abce362bcb",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_survey_consistency.py",
+      "source": "tests/test_survey_consistency.py",
+      "source_sha256": "ac9c03e3e9e1ff955be0a98845c00a0910cb01c052ada8198904af0c69e46e46",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_time_fields.py",
+      "source": "tests/test_time_fields.py",
+      "source_sha256": "0abe265de4fdad26dd9bd84699be1531c02cd9f78a81341ded353018ef617eae",
+      "action": "copy"
+    },
+    {
+      "path": "tests/test_timestamp_ns.py",
+      "source": "tests/test_timestamp_ns.py",
+      "source_sha256": "20afdef389718be61bea40e3385305ce661fb9b4ef6f2f9492c593b2b2cfffd2",
+      "action": "copy"
+    },
+    {
+      "path": "tools/capture_environment.py",
+      "source": "tools/capture_environment.py",
+      "source_sha256": "8bcd55c5f29945c13d767157031442cb030b583db641ba69892cecf29c7a6a3a",
+      "action": "copy"
+    },
+    {
+      "path": "tools/wiki_translations.py",
+      "source": "tools/wiki_translations.py",
+      "source_sha256": "a4f9ae42b3d6640d67fec33f7aa889df2c6c89beaff791e60e5bd435d6eb12ce",
+      "action": "copy"
+    },
+    {
+      "path": "README.md",
+      "source": "publication/overrides/README.md",
+      "source_sha256": "4c82d60c6c5963d7148160fbec397adb50e37c0483774d5082acaa5fd1e2e0c5",
+      "action": "override"
+    },
+    {
+      "path": "README.de.md",
+      "source": "publication/overrides/README.de.md",
+      "source_sha256": "5b6e83611a51ea6b537f4587674a7ce7c4b4c9240d2dc777a11fac00ed4d2b4a",
+      "action": "override"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "source": "publication/overrides/THIRD_PARTY.md",
+      "source_sha256": "44bd3e3cb103ff8bf01fafe658a71f0daeca3c70cd6dab3c702715cd735f1ada",
+      "action": "override"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "source": "publication/overrides/CONTRIBUTING.md",
+      "source_sha256": "cf9cac788b32651003e88295c854fa7bb8ab28cbe2eb985fca50e15a4ad0a58e",
+      "action": "override"
+    },
+    {
+      "path": "tools/docs_hooks.py",
+      "source": "publication/overrides/docs_hooks.py",
+      "source_sha256": "a7682f2b29b4898d7c96a8c001236ce0d9914130bf3200d6ead1ff09877fd3bf",
+      "action": "override"
+    },
+    {
+      "path": "tools/build_docs.py",
+      "source": "publication/overrides/build_docs.py",
+      "source_sha256": "674dae684c3b94921d55565eee0548cce4f7acb8fd5c434f8231e31d1efc2f02",
+      "action": "override"
+    },
+    {
+      "path": "tools/validate_docs_site.py",
+      "source": "publication/overrides/validate_docs_site.py",
+      "source_sha256": "19f2c6ed684622d667f9effdc8edc64c9875239c86fd495b38a2c98c1d86260d",
+      "action": "override"
+    },
+    {
+      "path": "scripts/wiki.py",
+      "source": "publication/overrides/wiki.py",
+      "source_sha256": "fa23b022ae7b610c4e4004bf4e17bff5cf93f31513960777123043529affe5f0",
+      "action": "override"
+    },
+    {
+      "path": "config/config.yaml",
+      "source": "publication/overrides/config.yaml",
+      "source_sha256": "2528428f82c3149f2ed6947761b3c004d34d6689e70bf405771e2e896cd451a5",
+      "action": "override"
+    },
+    {
+      "path": "config/plot_sub_configs/plot_route_map.yaml",
+      "source": "publication/overrides/plot_route_map.yaml",
+      "source_sha256": "dfb3a6f4d5247a289d6a0c1da3f0fd9816051372756090f9c7e642fe28dbd14e",
+      "action": "override"
+    },
+    {
+      "path": "src/core/camera_detection.py",
+      "source": "publication/overrides/camera_detection.py",
+      "source_sha256": "c12461caf4248269c6cfe7f7c7f4a24e33d36adceececc4c253379c2964248bd",
+      "action": "override"
+    },
+    {
+      "path": ".gitignore",
+      "source": "publication/overrides/gitignore.txt",
+      "source_sha256": "c8a032c1e442a28bea954382255f7b21b54f503634bb382d2e8b75c049a6508f",
+      "action": "override"
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "action": "omit-project-section"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "action": "omit-project-section"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.md",
+      "action": "omit-project-section"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.en.md",
+      "action": "omit-project-section"
+    },
+    {
+      "path": "docs/usage/configuration.md",
+      "action": "explicit-edit"
+    },
+    {
+      "path": "docs/usage/configuration.en.md",
+      "action": "explicit-edit"
+    },
+    {
+      "path": "mkdocs.yml",
+      "action": "explicit-edit"
+    },
+    {
+      "path": "requirements-headless.txt",
+      "action": "explicit-edit"
+    },
+    {
+      "path": "CITATION.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/README.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/README.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/development/getting-started.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/development/getting-started.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/api-compatibility.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/http-client.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/repository-validation.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/operations/repository-validation.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/research/reproducibility.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/lidar.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/outputs.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/outputs.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/quickstart.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/usage/source-rate.md",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "mkdocs.yml",
+      "action": "public-doc-links"
+    },
+    {
+      "path": "docs/README.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/development/getting-started.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/operations/diagnostics.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/operations/documentation-site.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/operations/repository-validation.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/camera-lidar-overlay.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/configuration.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/outputs.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "action": "translation-source-hash"
+    },
+    {
+      "path": "CITATION.md",
+      "action": "github-publication-links",
+      "before_sha256": "395209704ae19f93737a4734b70258f406125d5b485fde27eece729f5816946e"
+    },
+    {
+      "path": "README.de.md",
+      "action": "github-publication-links",
+      "before_sha256": "5b6e83611a51ea6b537f4587674a7ce7c4b4c9240d2dc777a11fac00ed4d2b4a"
+    },
+    {
+      "path": "README.md",
+      "action": "github-publication-links",
+      "before_sha256": "4c82d60c6c5963d7148160fbec397adb50e37c0483774d5082acaa5fd1e2e0c5"
+    },
+    {
+      "path": "docs/README.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "5dc938bdab1408ed41440c6d839532e8201d6f9c4605a3fbf39e8cb545ae8bed"
+    },
+    {
+      "path": "docs/README.md",
+      "action": "github-publication-links",
+      "before_sha256": "b229c847719fd8530fd3858fd94f7c9c12ef7fe18de7be672018b4c1f9352fc7"
+    },
+    {
+      "path": "docs/operations/api-compatibility.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "8ad9de0ecb959dc15a6639969d3f7e25cd33f7113a89337af07cfbe640f36948"
+    },
+    {
+      "path": "docs/operations/api-compatibility.md",
+      "action": "github-publication-links",
+      "before_sha256": "132975f08a6bc0561489c250c6e11956aaae8878ed59566cc32366fed41c6036"
+    },
+    {
+      "path": "docs/operations/http-client.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "7b6e28364edc413e78f657a61b7df9e724a6373e83c731e54e839f6f53f274ff"
+    },
+    {
+      "path": "docs/operations/http-client.md",
+      "action": "github-publication-links",
+      "before_sha256": "02f2fa6ab9e088f22c4a699f44c2a9f27d84764945808336260583f5235ad8c5"
+    },
+    {
+      "path": "docs/research/reproducibility.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "ec70050e3bfaf8f7d52962b45b602c4555cd0a030191292f9d913f2f1233b9d5"
+    },
+    {
+      "path": "docs/research/reproducibility.md",
+      "action": "github-publication-links",
+      "before_sha256": "8a597d6ed96545923a09f55684fe3ea2d24f97e05e14dd63b5af2609151a4081"
+    },
+    {
+      "path": "docs/usage/camera.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "88ed0d2d0f2b5105236dae173545e66f8a17d516dcc4a32ef0c12b8e8a33f268"
+    },
+    {
+      "path": "docs/usage/camera.md",
+      "action": "github-publication-links",
+      "before_sha256": "41c05aed3c6409493c2bd1e93b5b6ff9c17e4df6500c1f1af7dd5c34ce78f09d"
+    },
+    {
+      "path": "docs/usage/lidar.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "497528cb0f78b342299f936d80793e5782b1b9aaa0e068891e5ea42b7eb3d1ca"
+    },
+    {
+      "path": "docs/usage/lidar.md",
+      "action": "github-publication-links",
+      "before_sha256": "524b3b66a47453b210a34a83bc11c52bd85dec60e81e6ddf1423c22d32e49e05"
+    },
+    {
+      "path": "docs/usage/quickstart.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "35b708c6f3b6d7dc3ab8e9fc5d0eb90327cb52a4bb79e695ca5b7347143bd5a7"
+    },
+    {
+      "path": "docs/usage/quickstart.md",
+      "action": "github-publication-links",
+      "before_sha256": "8c26a5b0d84395543a9be0610fbd8ebad305d3d9c2179883b6dbd92e1af4b61d"
+    },
+    {
+      "path": "docs/usage/source-rate.en.md",
+      "action": "github-publication-links",
+      "before_sha256": "79c325f850f626ec1dd63b1376d980360559514500b8159767db4529a5e4e388"
+    },
+    {
+      "path": "docs/usage/source-rate.md",
+      "action": "github-publication-links",
+      "before_sha256": "3fe9be63fe34dbea7887cf6f70b36e3cfb1fa939976eb94123c529e978cd3236"
+    },
+    {
+      "path": "mkdocs.yml",
+      "action": "github-publication-links",
+      "before_sha256": "4a2711cb68ca0d8699559f53c31f34a35b47ea5ec8813cb10fcf460af871b1dc"
+    }
+  ],
+  "repository_url": "https://github.com/digitalsow/rosbag2-analysis",
+  "default_branch": "main",
+  "github_owner": "digitalsow"
+}

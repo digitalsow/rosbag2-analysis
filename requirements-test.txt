@@ -1,0 +1,4 @@
+# Use after requirements-headless.txt or requirements.txt.
+pytest==8.3.5
+# Optional workbook assembly script (also requires the separately generated sheets).
+lxml==5.3.2

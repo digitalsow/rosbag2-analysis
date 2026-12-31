@@ -1,0 +1,41 @@
+{
+  "schema": "rosbag-module-compatibility.v1",
+  "pairs": [
+    {
+      "db3_rest_api": "0.1.0",
+      "post_processing_raw_data": "0.1.0",
+      "status": "compatible",
+      "basis": "User confirmation, 2026-11-20; standalone API/client compatibility, not Waterway Studio integration or native acceptance.",
+      "source_revisions": {
+        "db3_rest_api": "476ef66",
+        "post_processing_raw_data": "cb0b1a5"
+      }
+    },
+    {
+      "db3_rest_api": "0.1.1",
+      "post_processing_raw_data": "0.1.1",
+      "status": "compatible",
+      "basis": "Verified by local API/client and DB3/MCAP fixture tests on 2026-11-20 in the main-preparation worktrees. No native ROS/host acceptance or release. Source revisions identify imported inputs; final candidate commits are recorded in the parent preparation report.",
+      "source_revisions": {
+        "db3_rest_api": "a54ffad",
+        "post_processing_raw_data": "bfa39f4"
+      }
+    },
+    {
+      "db3_rest_api": "0.1.1",
+      "post_processing_raw_data": "0.2.0",
+      "status": "compatible",
+      "basis": "Shared HTTP contracts and local Studio-worker fixtures (GNSS, camera, exact LiDAR batches), 2026-11-20. Native ROS/storage, deployed Studio and scientific acceptance remain separate."
+    },
+    {
+      "db3_rest_api": "0.1.2",
+      "post_processing_raw_data": "0.2.0",
+      "status": "compatible",
+      "basis": "2026-12-21, offline Flask and client tests with SQLite and MCAP, image retrieval and exact point cloud batches. No native ROS or deployed service acceptance. Base revisions identify the checkouts, see export hashes for local changes.",
+      "source_revisions": {
+        "db3_rest_api": "841505cecbbfdef44fd50a0f7adbea27bbee3dcc",
+        "post_processing_raw_data": "2289509186b4f2e2f1f76aca393ad79c051961a0"
+      }
+    }
+  ]
+}

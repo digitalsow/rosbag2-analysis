@@ -1,0 +1,56 @@
+# Shared recording-profile schema. Copy a vehicle profile to add another rig.
+# These files contain sensor semantics only. API URLs, bag identity, UTC windows,
+# selected operations, credentials and output paths belong in the run config.
+# Set recording_profile: auto in the run config, or select a profile ID explicitly.
+# profile_assignments maps exact API recording identities to profile IDs and takes
+# precedence over automatic detection. A manual recording_profile takes precedence
+# over those assignments. Unknown/ambiguous recordings require explicit selection.
+schema: recording_profile_v1
+label: Generic recording
+# Sources are ordered preferences, not guesses. A source must match both topic and
+# ROS type and have messages. Every missing role remains unavailable. '*' is only
+# for vendor-specific scalar tables whose native schema is preserved unchanged.
+# canonical names preserve the existing plot/calculation namespace; they do not
+# rename recorded topics, TF frames, exact source references or messages on disk.
+roles:
+  position: {group: gps, canonical: /gnss_heck/nav_sat_fix, sources: []}
+  position_bow: {group: gps, canonical: /gnss_bug/nav_sat_fix, sources: []}
+  pose: {group: gps, canonical: /gnss_heck/pose, sources: []}
+  pose_bow: {group: gps, canonical: /gnss_bug/pose, sources: []}
+  twist: {group: gps, canonical: /gnss_heck/twist, sources: []}
+  imu: {group: gps, canonical: /gnss_heck/imu, sources: []}
+  imu_raw: {group: gps, canonical: /gnss_heck/imu_raw, sources: []}
+  magnetic_field: {group: gps, canonical: /gnss_heck/magnetic_field, sources: []}
+  pressure: {group: gps, canonical: /gnss_heck/barometric_pressure, sources: []}
+  filter_status: {group: gps, canonical: /gnss_heck/filter_status, sources: []}
+  temperature: {group: gps, canonical: /gnss_heck/temperature, sources: []}
+  system_status: {group: gps, canonical: /gnss_heck/system_status, sources: []}
+  sonar_position: {group: gps, canonical: /sonar_position_data, sources: []}
+  sonar_cloud: {group: map, canonical: /sonar_pointcloud, sources: []}
+  kiss_odometry: {group: odom, canonical: /kiss/odometry, sources: []}
+  kiss_map: {group: map, canonical: /kiss/local_map, sources: []}
+  local_odometry: {group: odom, canonical: /odometry/local, sources: []}
+  global_odometry: {group: odom, canonical: /odometry/global, sources: []}
+  gps_odometry: {group: odom, canonical: /odometry/gps_heck, sources: []}
+  filtered_position: {group: odom, canonical: /gps/filtered_heck, sources: []}
+  motor_setpoint: {group: motors, canonical: /antrieb/sollwerte, sources: []}
+  motor_feedback: {group: motors, canonical: /antrieb/istwerte, sources: []}
+  motor_status: {group: motors, canonical: /antrieb/status, sources: []}
+  wind: {group: wind, canonical: /hd52_3d/data, sources: []}
+  camera_aft: {group: camera, canonical: /aft/camera/image_raw/compressed, sources: []}
+  camera_right: {group: camera, canonical: /right/camera/image_raw/compressed, sources: []}
+  camera_left: {group: camera, canonical: /left/camera/image_raw/compressed, sources: []}
+  camera_front: {group: camera, canonical: /front/camera/image_raw/compressed, sources: []}
+  lidar_front: {group: lidar, canonical: /lidar_front/points_raw, sources: []}
+  lidar_aft: {group: lidar, canonical: /lidar_aft/points_raw, sources: []}
+  lidar_left: {group: lidar, canonical: /lidar_left/points_raw, sources: []}
+  lidar_right: {group: lidar, canonical: /lidar_right/points_raw, sources: []}
+  lidar_long_range_left: {group: lidar, canonical: /lidar_long_range_left/points_raw, sources: []}
+# Supported adapters: identity, model_gps, model_pose, pixhawk_imu.
+# Model adapters retain their existing conventions; choosing a profile does not
+# validate an ENU/NED conversion, heading, lever arm or sensor calibration.
+plot_adapter: standard
+map_datasource: triple_lidar
+# References identify the rig's calibration files. Recorded URDF/TF remains the
+# source of mounting geometry; a profile never manufactures missing transforms.
+calibrations: []

@@ -1,0 +1,40 @@
+id: boris_kluge
+label: Boris Kluge
+# Any of these roles can identify a partial recording. If another profile also
+# matches, detection remains ambiguous and the operator must choose.
+identify_roles: [position, position_bow, lidar_aft, lidar_left, lidar_right, camera_aft]
+calibrations: [config/plot_sub_configs/camera_lidar_overlay.yaml, config/plot_sub_configs/right_camera_lidar_overlay.yaml]
+roles:
+  position: {sources: [{topic: /gnss_heck/nav_sat_fix, type: sensor_msgs/msg/NavSatFix}]}
+  position_bow: {sources: [{topic: /gnss_bug/nav_sat_fix, type: sensor_msgs/msg/NavSatFix}]}
+  pose: {sources: [{topic: /gnss_heck/pose, type: geometry_msgs/msg/PoseStamped}, {topic: /gnss_heck/pose, type: geometry_msgs/msg/Pose}]}
+  pose_bow: {sources: [{topic: /gnss_bug/pose, type: geometry_msgs/msg/PoseStamped}, {topic: /gnss_bug/pose, type: geometry_msgs/msg/Pose}]}
+  twist: {sources: [{topic: /gnss_heck/twist, type: '*'}]}
+  imu: {sources: [{topic: /gnss_heck/imu, type: sensor_msgs/msg/Imu}]}
+  imu_raw: {sources: [{topic: /gnss_heck/imu_raw, type: sensor_msgs/msg/Imu}]}
+  magnetic_field: {sources: [{topic: /gnss_heck/magnetic_field, type: '*'}]}
+  pressure: {sources: [{topic: /gnss_heck/barometric_pressure, type: '*'}]}
+  filter_status: {sources: [{topic: /gnss_heck/filter_status, type: '*'}]}
+  temperature: {sources: [{topic: /gnss_heck/temperature, type: '*'}]}
+  system_status: {sources: [{topic: /gnss_heck/system_status, type: '*'}]}
+  sonar_position: {sources: [{topic: /sonar_position_data, type: '*'}]}
+  sonar_cloud: {sources: [{topic: /sonar_pointcloud, type: sensor_msgs/msg/PointCloud2}]}
+  kiss_odometry: {sources: [{topic: /kiss/odometry, type: nav_msgs/msg/Odometry}]}
+  kiss_map: {sources: [{topic: /kiss/local_map, type: sensor_msgs/msg/PointCloud2}]}
+  local_odometry: {sources: [{topic: /odometry/local, type: nav_msgs/msg/Odometry}]}
+  global_odometry: {sources: [{topic: /odometry/global, type: nav_msgs/msg/Odometry}]}
+  gps_odometry: {sources: [{topic: /odometry/gps_heck, type: nav_msgs/msg/Odometry}]}
+  filtered_position: {sources: [{topic: /gps/filtered_heck, type: sensor_msgs/msg/NavSatFix}]}
+  motor_setpoint: {sources: [{topic: /antrieb/sollwerte, type: '*'}]}
+  motor_feedback: {sources: [{topic: /antrieb/istwerte, type: '*'}]}
+  motor_status: {sources: [{topic: /antrieb/status, type: '*'}]}
+  wind: {sources: [{topic: /hd52_3d/data, type: '*'}]}
+  camera_aft: {sources: [{topic: /aft/camera/image_raw/compressed, type: sensor_msgs/msg/CompressedImage}]}
+  camera_right: {sources: [{topic: /right/camera/image_raw/compressed, type: sensor_msgs/msg/CompressedImage}]}
+  camera_left: {sources: [{topic: /left/camera/image_raw/compressed, type: sensor_msgs/msg/CompressedImage}]}
+  camera_front: {sources: [{topic: /front/camera/image_raw/compressed, type: sensor_msgs/msg/CompressedImage}]}
+  lidar_front: {sources: [{topic: /lidar_front/points_raw, type: sensor_msgs/msg/PointCloud2}]}
+  lidar_aft: {sources: [{topic: /lidar_aft/points_raw, type: sensor_msgs/msg/PointCloud2}]}
+  lidar_left: {sources: [{topic: /lidar_left/points_raw, type: sensor_msgs/msg/PointCloud2}]}
+  lidar_right: {sources: [{topic: /lidar_right/points_raw, type: sensor_msgs/msg/PointCloud2}]}
+  lidar_long_range_left: {sources: [{topic: /lidar_long_range_left/points_raw, type: sensor_msgs/msg/PointCloud2}]}

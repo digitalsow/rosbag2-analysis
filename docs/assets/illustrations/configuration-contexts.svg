@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
+  <title id="title">Eine Konfiguration, zwei Pfadkontexte</title>
+  <desc id="description">Die ausgewählte YAML-Datei beschreibt lokale Clientpfade, die Backend-Adresse und serverseitige Bag- und Exportpfade. Relative lokale Pfade gelten ab dem Arbeitsverzeichnis; der Client benötigt keinen gemeinsamen Bag-Mount.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#2563eb"/></marker>
+    <marker id="arrow-gray" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#64748b"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172b4d; }
+      .heading { font-size: 26px; font-weight: 650; }
+      .body { font-size: 21px; }
+      .small { font-size: 18px; fill: #475569; }
+      .code { font-family: Consolas, "Liberation Mono", monospace; font-size: 22px; font-weight: 600; }
+      .label { font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1600" height="460" rx="16" fill="#ffffff"/>
+  <text x="28" y="36" class="heading">Eine Konfiguration, zwei Pfadkontexte</text>
+  <text x="1572" y="32" class="label" text-anchor="end" fill="#64748b" style="fill:#64748b">KONFIGURATION</text>
+  <text x="28" y="444" class="small">Relative lokale Pfade gelten ab dem Arbeitsverzeichnis. API-Pfade müssen auf dem API-Rechner bzw. im Container gültig sein.</text>
+  <rect x="24" y="92" width="480" height="316" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="48" y="129" class="heading">Client: lokal</text>
+  <text x="48" y="171" class="body">Cache und Preconditions</text>
+  <text x="48" y="202" class="body">Excel-Arbeitsmappe</text>
+  <text x="48" y="233" class="body">Download- und Entpackziele</text>
+  <text x="48" y="290" class="code">paths.cache_dir</text>
+  <text x="48" y="324" class="code">paths.excel_path</text>
+  <text x="48" y="375" class="small">Kein lokaler Bag-Mount erforderlich.</text>
+  <rect x="568" y="128" width="464" height="242" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="592" y="165" class="heading">Gewählte YAML-Datei</text>
+  <text x="592" y="207" class="body">--config wählt eine Datei</text>
+  <text x="592" y="238" class="body">backend.base_url → HTTP</text>
+  <text x="592" y="269" class="body">Bag + UTC-Zeitfenster</text>
+  <text x="592" y="300" class="body">aquisition · jobs · plots</text>
+  <path d="M568 246H508" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M1032 246H1092" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="1096" y="92" width="480" height="316" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1120" y="129" class="heading">API: serverseitig</text>
+  <text x="1120" y="171" class="body">Aufzeichnungen lesen</text>
+  <text x="1120" y="202" class="body">ROS-nahe Daten auslesen</text>
+  <text x="1120" y="233" class="body">Exportwurzeln auflösen</text>
+  <text x="1120" y="290" class="code">paths.rosbag_dir</text>
+  <text x="1120" y="324" class="code">paths.lidar_export_dir</text>
+  <text x="1120" y="375" class="small">Bag-Pfade werden nicht lokal geprüft.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title description">
+  <title id="title">LiDAR: Sensordaten im gemeinsamen Zielframe</title>
+  <desc id="description">Die API löst die aufgezeichnete oder bewusst überschriebene URDF-/TF-Konfiguration auf. Der Client wählt die zur exakten Aufnahmezeit passende Matrix und transformiert jeden Sensorframe in den Zielframe. Die Konfiguration gilt für Viewer und LAZ-Export.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#2563eb"/></marker>
+    <marker id="arrow-gray" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#64748b"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #172b4d; }
+      .heading { font-size: 26px; font-weight: 650; }
+      .body { font-size: 21px; }
+      .small { font-size: 18px; fill: #475569; }
+      .code { font-family: Consolas, "Liberation Mono", monospace; font-size: 22px; font-weight: 600; }
+      .label { font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <rect width="1600" height="460" rx="16" fill="#ffffff"/>
+  <text x="28" y="36" class="heading">LiDAR: Sensordaten im gemeinsamen Zielframe</text>
+  <text x="1572" y="32" class="label" text-anchor="end" fill="#64748b" style="fill:#64748b">LIDAR &amp; GEOMETRIE</text>
+  <text x="28" y="444" class="small">Einzelne leere Clouds sind gültige Frames. Fehlende Indizes und unaufgelöste Transformationen bleiben davon verschieden.</text>
+  <rect x="24" y="82" width="380" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="119" class="heading">Sensorframes</text>
+  <text x="48" y="165" class="body">LiDAR A</text>
+  <circle cx="220" cy="157" r="4" fill="#2563eb"/>
+  <circle cx="240" cy="146" r="4" fill="#2563eb"/>
+  <circle cx="258" cy="166" r="4" fill="#2563eb"/>
+  <circle cx="278" cy="139" r="4" fill="#2563eb"/>
+  <circle cx="295" cy="161" r="4" fill="#2563eb"/>
+  <circle cx="312" cy="149" r="4" fill="#2563eb"/>
+  <text x="48" y="273" class="body">LiDAR B</text>
+  <circle cx="220" cy="265" r="4" fill="#0f766e"/>
+  <circle cx="240" cy="254" r="4" fill="#0f766e"/>
+  <circle cx="258" cy="274" r="4" fill="#0f766e"/>
+  <circle cx="278" cy="247" r="4" fill="#0f766e"/>
+  <circle cx="295" cy="269" r="4" fill="#0f766e"/>
+  <circle cx="312" cy="257" r="4" fill="#0f766e"/>
+  <text x="48" y="365" class="small">Je Topic: exakte Frame-Referenz</text>
+  <text x="48" y="391" class="small">Bag · Split · ns · Ordinal / ID</text>
+  <path d="M404 236H486" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="490" y="82" width="556" height="330" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="514" y="119" class="heading">API löst URDF / TF auf</text>
+  <text x="514" y="161" class="body">Standard: Konfiguration der Aufnahme</text>
+  <text x="514" y="192" class="body">Optional: lokales URDF-XML per POST</text>
+  <text x="514" y="223" class="body">Client wählt Matrix der Aufnahmeepoche</text>
+  <rect x="514" y="284" width="508" height="74" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="538" y="331" class="code">p_target = R · p_source + t</text>
+  <text x="514" y="390" class="small">Meter · homogene 4×4-Matrizen</text>
+  <path d="M1046 236H1128" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="1132" y="82" width="444" height="330" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1156" y="119" class="heading">Gemeinsamer Zielframe</text>
+  <path d="M1194 260h290M1194 260v-100" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1230" cy="235" r="4" fill="#2563eb"/>
+  <circle cx="1248" cy="213" r="4" fill="#2563eb"/>
+  <circle cx="1270" cy="240" r="4" fill="#2563eb"/>
+  <circle cx="1287" cy="202" r="4" fill="#2563eb"/>
+  <circle cx="1309" cy="222" r="4" fill="#2563eb"/>
+  <circle cx="1330" cy="195" r="4" fill="#2563eb"/>
+  <circle cx="1272" cy="211" r="4" fill="#0f766e"/>
+  <circle cx="1290" cy="189" r="4" fill="#0f766e"/>
+  <circle cx="1312" cy="216" r="4" fill="#0f766e"/>
+  <circle cx="1329" cy="178" r="4" fill="#0f766e"/>
+  <circle cx="1351" cy="198" r="4" fill="#0f766e"/>
+  <circle cx="1372" cy="171" r="4" fill="#0f766e"/>
+  <text x="1156" y="309" class="small">Viewer: letzter Frame je Topic</text>
+  <text x="1156" y="343" class="small">LAZ: dieselben LiDAR-Optionen</text>
+  <text x="1156" y="385" class="small">Keine zeitliche Synchronisierung</text>
+</svg>
